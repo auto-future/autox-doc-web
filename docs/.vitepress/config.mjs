@@ -102,14 +102,14 @@ const enSidebar = {
 // ============================================================
 const zhNav = [
   { text: '首页', link: '/zh/' },
-  { text: '功能特�?, link: '/zh/features/' },
+  { text: '功能特性', link: '/zh/features/' },
   {
     text: '文档',
     items: [
-      { text: '快速入�?, link: '/zh/docs/getting-started' },
+      { text: '快速入门', link: '/zh/docs/getting-started' },
       { text: '安装指南', link: '/zh/docs/installation' },
-      { text: '快速上�?, link: '/zh/docs/quick-start' },
-      { text: 'MCP 服务�?, link: '/zh/docs/mcp-servers' },
+      { text: '快速上手', link: '/zh/docs/quick-start' },
+      { text: 'MCP 服务器', link: '/zh/docs/mcp-servers' },
       { text: '桌面应用', link: '/zh/docs/desktop-app' },
     ]
   },
@@ -128,21 +128,21 @@ const zhSidebar = {
   '/zh/docs/': [{
     text: '文档',
     items: [
-      { text: '快速入�?, link: '/zh/docs/getting-started' },
+      { text: '快速入门', link: '/zh/docs/getting-started' },
       { text: '安装指南', link: '/zh/docs/installation' },
-      { text: '快速上�?, link: '/zh/docs/quick-start' },
-      { text: 'MCP 服务�?, link: '/zh/docs/mcp-servers' },
+      { text: '快速上手', link: '/zh/docs/quick-start' },
+      { text: 'MCP 服务器', link: '/zh/docs/mcp-servers' },
       { text: '桌面应用', link: '/zh/docs/desktop-app' },
     ]
   }],
   '/zh/features/': [{
-    text: '功能特�?,
+    text: '功能特性',
     items: [
       { text: '概览', link: '/zh/features/' },
       { text: 'AI Agent 编排', link: '/zh/features/agent-orchestration' },
       { text: 'MCP 协议', link: '/zh/features/mcp-protocol' },
       { text: '进程管理', link: '/zh/features/process-management' },
-      { text: '知识�?& RAG', link: '/zh/features/knowledge-base' },
+      { text: '知识库 & RAG', link: '/zh/features/knowledge-base' },
     ]
   }]
 }
@@ -177,10 +177,10 @@ export default defineConfig({
       }
     },
     zh: {
-      label: '简体中�?,
+      label: '简体中文',
       lang: 'zh-CN',
-      title: 'AutoX - AI 自动化平�?,
-      description: 'AutoX 是一个本地优先、开源的 AI 自动化平台。支�?MCP 协议，可在桌面端构建、部署和管理 AI Agent。支�?Windows、macOS、Linux�?,
+      title: 'AutoX - AI 自动化平台',
+      description: 'AutoX 是一个本地优先、开源的 AI 自动化平台。支持 MCP 协议，可在桌面端构建、部署和管理 AI Agent。支持 Windows、macOS、Linux。',
       themeConfig: {
         logo: '/logo.svg',
         siteTitle: 'AutoX',
@@ -188,32 +188,16 @@ export default defineConfig({
         sidebar: zhSidebar,
         socialLinks: [{ icon: 'github', link: 'https://github.com/auto-future/AutoX' }],
         footer: {
-          message: '基于 MIT 许可证发布�?,
-          copyright: 'Copyright © 2025 AutoX 贡献�?
+          message: '基于 MIT 许可证发布',
+          copyright: 'Copyright © 2025 AutoX 贡献者'
         },
         search: { provider: 'local', options: { detailedView: true } },
         editLink: {
           pattern: 'https://github.com/auto-future/autox-doc-web/edit/main/docs/:path',
-          text: '�?GitHub 上编辑此�?
+          text: '在 GitHub 上编辑此页'
         },
-        lastUpdated: { text: '最后更�?, formatOptions: { dateStyle: 'long', timeStyle: 'short' } },
+        lastUpdated: { text: '最后更新', formatOptions: { dateStyle: 'long', timeStyle: 'short' } },
       }
     }
-  },
-
-  // Shared head across both locales
-  head: [
-    ...sharedHead,
-    ['meta', { property: 'og:title', content: 'AutoX - AI-Powered Automation Platform' }],
-    ['meta', { property: 'og:description', content: 'Open source, local-first AI automation platform. Build and deploy AI agents with MCP protocol support on your desktop.' }],
-    ['meta', { property: 'og:locale', content: 'en_US' }],
-    ['meta', { name: 'twitter:title', content: 'AutoX - AI-Powered Automation Platform' }],
-    ['meta', { name: 'twitter:description', content: 'Open source, local-first AI automation platform. Build and deploy AI agents with MCP protocol support.' }],
-  ],
-
-  sitemap: { hostname: 'https://auto-future.github.io/autox-doc-web', lastmodDateOnly: false },
-
-  markdown: { theme: { light: 'github-light', dark: 'github-dark' } },
-
-  cleanUrls: true,
+  }
 })
