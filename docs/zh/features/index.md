@@ -1,0 +1,117 @@
+---
+title: AutoX 功能特性
+description: 探索 AutoX 功能 — AI Agent 编排、MCP 协议、RAG 知识库、进程管理和桌面应用。
+head:
+  - - meta
+    - name: "keywords"
+      content: "AutoX 功能, AI Agent, MCP 协议, RAG, 知识库, 进程管理, 桌面 AI"
+  - - meta
+    - property: "og:title"
+      content: "AutoX 功能特性 — 完整的 AI 自动化"
+  - - meta
+    - property: "og:description"
+      content: "功能齐全的 AI 自动化平台：Agent 编排、MCP 协议、本地 RAG 知识库、企业级进程管理。"
+  - - meta
+    - property: "og:locale"
+      content: "zh_CN"
+  - - script
+    - type: "application/ld+json"
+    - |
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "什么是 AutoX？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AutoX 是一个开源、本地优先的 AI 自动化平台，运行在你的桌面上。它通过 Model Context Protocol（MCP）让 AI Agent 协同工作，内置文件系统访问、数据库查询、进程管理等工具。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AutoX 会将数据发送到云端吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会。AutoX 完全本地优先。所有数据、嵌入向量和处理都在你的机器上进行。无遥测，无云端依赖。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AutoX 是免费的吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "是的，AutoX 基于 MIT 许可证免费开源。你可以免费用于个人或商业项目。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "AutoX 支持哪些 AI 模型？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AutoX 支持 OpenAI 模型（GPT-4o、GPT-4 等）、Anthropic Claude 模型以及任何兼容 OpenAI API 的端点。"
+            }
+          }
+        ]
+      }
+---
+
+# ✨ 功能特性
+
+AutoX 拥有强大的 AI 自动化功能。每一项功能都以**隐私、可扩展性和开发者体验**为设计核心。
+
+## 🧠 AI Agent 编排
+创建、管理和编排多个具有不同角色和能力的 AI Agent。
+- 多 Agent 协作：Agent 间通信、委派和共享上下文
+- 角色化配置：每个 Agent 独立配置系统提示词、工具和模型
+- 对话记忆：完整的聊天历史，支持搜索和导出
+- 串行与并行工作流：管道、扇形发散、层次化模式
+
+[了解更多 →](/zh/features/agent-orchestration)
+
+## 🔌 MCP 协议支持
+完整实现 Model Context Protocol，实现无缝工具集成。
+- 5 个内置服务器：文件系统、进程管理、数据库、Shell、嵌入向量
+- 自定义服务器支持：连接任何 MCP 兼容的服务器
+- 双传输模式：本地 stdio、远程 HTTP/SSE
+- 多层安全：进程隔离、工作区限制、审计日志
+
+[了解更多 →](/zh/features/mcp-protocol)
+
+## 📚 知识库与 RAG
+内置检索增强生成，采用本地向量存储。
+- 本地嵌入：all-MiniLM-L6-v2，隐私优先处理
+- 多格式支持：PDF、Markdown、TXT、CSV、JSON、HTML
+- 语义搜索：跨文档快速相似度搜索
+- 集合管理：将文档组织为逻辑分组
+
+[了解更多 →](/zh/features/knowledge-base)
+
+## ⚙️ 企业级进程管理
+对所有自动化进程的全生命周期管理。
+- 健康监控：可配置的健康检查，自动恢复
+- 资源追踪：每个进程的 CPU 和内存监控
+- 优雅关闭：SIGTERM 带可配置超时
+- 重启策略：总是重启、失败时重启、永不重启，带频率限制
+
+[了解更多 →](/zh/features/process-management)
+
+## 🔒 安全与隐私
+- 全本地 — 无云端，无第三方服务器
+- API 密钥在本地配置中加密存储
+- 每个 MCP 服务器进程隔离
+- 文件系统访问的工作区限制
+- 所有工具调用的审计日志
+- 无遥测 — 零数据离开你的机器
+
+## 📊 对比
+
+| | AutoX | 云端 AI 平台 |
+|---|-------|-------------------|
+| **数据位置** | 本地 | 云端服务器 |
+| **隐私** | 完全掌控 | 共享基础设施 |
+| **费用** | 免费（MIT） | 订阅费用 |
+| **离线使用** | 支持 | 不支持 |
+| **定制化** | 完整源码访问 | 有限 |
+| **MCP 支持** | 内置 | 极少/无 |
