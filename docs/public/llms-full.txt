@@ -1,0 +1,41 @@
+# AutoX — Complete Documentation for AI/LLM Consumption
+
+## Overview
+AutoX is an open-source, local-first AI automation platform designed to run entirely on your desktop. It enables developers to build, deploy, and orchestrate AI agents with full Model Context Protocol (MCP) support.
+
+### Key Differentiators
+- Local-First: All data, embeddings, and processing happen on your machine
+- Desktop-Native: Built with Wails + Vue 3, runs on Windows/macOS/Linux
+- MCP Protocol: Complete implementation of the open standard for AI tool integration
+- Open Source: MIT License, free for personal and commercial use
+
+### Architecture
+1. Desktop App (Wails + Vue 3 + TypeScript frontend)
+2. Go Backend Server (REST API on localhost:8099)
+3. 5 Built-in MCP Servers (filesystem, process, databases, sh, embedding)
+4. SQLite Database (all data stored locally)
+5. Local Embedding Service (all-MiniLM-L6-v2 for vector embeddings)
+
+## Complete Feature Documentation
+
+### AI Agent Orchestration
+Each agent is a self-contained AI worker with system prompt, AI model (OpenAI/Anthropic), tools (MCP), and memory. Agents work in sequential pipeline, parallel processing, or hierarchical delegation patterns.
+
+### MCP Protocol Support
+Built-in servers: filesystem, process, databases, sh, embedding. Transport: stdio (local) and HTTP/SSE (remote). Security: process isolation, workspace restrictions, command whitelisting, audit logging.
+
+### Knowledge Base & RAG
+Pipeline: Document Upload → Chunk Split → Local Embedding → Vector Store → Semantic Search → LLM Generation. Supports MD, TXT, PDF, CSV, JSON, HTML. Embedding model: all-MiniLM-L6-v2 (384 dim, ~90MB).
+
+### Process Management
+Health checks (default 10s), auto-recovery with exponential backoff, resource tracking (CPU/memory), graceful shutdown.
+
+### Desktop Application
+System tray, keyboard shortcuts (Ctrl+N, Ctrl+K, Ctrl+,, F11), auto-start, dark/light themes.
+
+## Contact
+- Website: https://autox.io
+- GitHub: https://github.com/auto-future/AutoX
+- Email: autox@autox.io
+- WeChat: ssyj888666888
+- License: MIT

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://autox.io/sitemap.xml
+Crawl-delay: 1

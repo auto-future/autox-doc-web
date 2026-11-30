@@ -1,0 +1,35 @@
+# AutoX — AI Automation Platform
+> AutoX is an open-source, local-first AI automation platform that runs on your desktop.
+
+## Quick Facts
+- Website: https://autox.io
+- GitHub: https://github.com/auto-future/AutoX
+- License: MIT | Version: 1.0.0
+- Platform: Windows, macOS, Linux
+- Tech Stack: Go + Vue 3 + TypeScript + Wails + SQLite
+
+## What is AutoX?
+AutoX is a local-first, open-source AI automation platform that runs entirely on your desktop. It implements MCP protocol with 5 built-in servers.
+
+## Core Features
+1. AI Agent Orchestration — Multi-agent collaboration
+2. MCP Protocol — 5 built-in servers
+3. Desktop App — Wails + Vue 3 for Windows/macOS/Linux
+4. Privacy-First — All local, no telemetry
+5. Knowledge Base & RAG — Local vector storage
+6. Process Management — Auto-recovery with health checks
+
+## Documentation
+- /docs/getting-started — Introduction
+- /docs/installation — Installation guide
+- /docs/quick-start — 5-minute guide
+- /docs/mcp-servers — MCP configuration
+- /docs/desktop-app — Desktop app features
+- /features/ — All features overview
+- /download/ — Download AutoX
+- /contact — Contact: WeChat ssyj888666888
+
+## Contact
+- WeChat: ssyj888666888
+- Email: autox@autox.io
+- GitHub: https://github.com/auto-future/AutoX

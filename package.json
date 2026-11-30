@@ -1,0 +1,20 @@
+{
+  "name": "autox-io",
+  "version": "1.0.0",
+  "description": "AutoX — Open Source, Local-First AI Automation Platform. Official website at autox.io.",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.44"
+  },
+  "keywords": ["autox", "ai-automation", "ai-agent", "mcp-protocol", "desktop-automation", "open-source", "local-first", "rag", "knowledge-base"],
+  "author": "AutoX Contributors",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/auto-future/autox-doc-web.git" },
+  "homepage": "https://autox.io"
+}
