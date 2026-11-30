@@ -1,1 +1,42 @@
-# AutoX — Official Website\n\n[![Deploy](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml/badge.svg)](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml)\n\n🌐 **Website**: [autox.io](https://autox.io)\n\nOfficial website for **AutoX** — open-source, local-first AI automation platform.\n\n## Quick Start\n\n```bash\nnpm install\nnpm run dev     # Dev server at localhost:5173\nnpm run build   # Production build\nnpm run preview # Preview production build\n```\n\n## Structure\n\n```\ndocs/\n├── .vitepress/config.mjs    # Site configuration\n├── index.md                  # Homepage\n├── about.md                  # About page\n├── contact.md                # Contact (WeChat: ssyj888666888)\n├── features/                 # Feature docs\n├── docs/                     # User documentation\n├── download/                 # Download page\n└── public/                   # Static assets (CNAME, robots.txt, llms.txt)\n```\n\n## Deploy\n\nPush to `main` triggers GitHub Pages deploy with custom domain `autox.io`.\n\n## Links\n- **AutoX App**: [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX)\n- **Website**: [autox.io](https://autox.io)\n- **Contact**: WeChat `ssyj888666888` | autox@autox.io\n\n## License\nMIT\n
+# AutoX — Official Website
+
+[![Deploy](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml/badge.svg)](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml)
+
+🌐 **Website**: [autox.io](https://autox.io)
+
+Official website for **AutoX** — open-source, local-first AI automation platform.
+
+## Quick Start
+
+```bash
+npm install
+npm run dev     # Dev server at localhost:5173
+npm run build   # Production build
+npm run preview # Preview production build
+```
+
+## Structure
+
+```
+docs/
+├── .vitepress/config.mjs    # Site configuration
+├── index.md                  # Homepage
+├── about.md                  # About page
+├── contact.md                # Contact (WeChat: ssyj888666888)
+├── features/                 # Feature docs
+├── docs/                     # User documentation
+├── download/                 # Download page
+└── public/                   # Static assets (CNAME, robots.txt, llms.txt)
+```
+
+## Deploy
+
+Push to `main` triggers GitHub Pages deploy with custom domain `autox.io`.
+
+## Links
+- **AutoX App**: [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX)
+- **Website**: [autox.io](https://autox.io)
+- **Contact**: WeChat `ssyj888666888` | autox@autox.io
+
+## License
+MIT
