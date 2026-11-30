@@ -1,21 +1,13 @@
-# AutoX — Complete Documentation for AI/LLM Consumption | 完整文档（AI/LLM 消费用）
+# AutoX �?Complete Documentation for AI/LLM Consumption | 完整文档（AI/LLM 消费用）
 
 ## Overview | 概述
 AutoX is an open-source, local-first AI automation platform designed to run entirely on your desktop. It enables developers to build, deploy, and orchestrate AI agents with full Model Context Protocol (MCP) support.
 
-AutoX 是一个开源、本地优先的 AI 自动化平台，完全在你的桌面上运行。它使开发者能够通过完整的 Model Context Protocol（MCP）支持来构建、部署和编排 AI Agent。
-
-### Key Differentiators | 关键差异化
-- Local-First: All data, embeddings, and processing happen on your machine | 本地优先：所有数据、嵌入和处理都在你的机器上
-- Desktop-Native: Built with Wails + Vue 3, runs on Windows/macOS/Linux | 桌面原生：基于 Wails + Vue 3，支持 Windows/macOS/Linux
-- MCP Protocol: Complete implementation of the open standard for AI tool integration | MCP 协议：完整实现 AI 工具集成的开放标准
-- Open Source: MIT License, free for personal and commercial use | 开源：MIT 许可证，个人和商业用途免费
-
+AutoX 是一个开源、本地优先的 AI 自动化平台，完全在你的桌面上运行。它使开发者能够通过完整�?Model Context Protocol（MCP）支持来构建、部署和编排 AI Agent�?
+### Key Differentiators | 关键差异�?- Local-First: All data, embeddings, and processing happen on your machine | 本地优先：所有数据、嵌入和处理都在你的机器�?- Desktop-Native: Built with Wails + Vue 3, runs on Windows/macOS/Linux | 桌面原生：基�?Wails + Vue 3，支�?Windows/macOS/Linux
+- MCP Protocol: Complete implementation of the open standard for AI tool integration | MCP 协议：完整实�?AI 工具集成的开放标�?- Open Source: MIT License, free for personal and commercial use | 开源：MIT 许可证，个人和商业用途免�?
 ### Architecture | 架构
-1. Desktop App (Wails + Vue 3 + TypeScript frontend) | 桌面应用（Wails + Vue 3 + TypeScript 前端）
-2. Go Backend Server (REST API on localhost:8099) | Go 后端服务器（REST API，localhost:8099）
-3. 5 Built-in MCP Servers (filesystem, process, databases, sh, embedding) | 5 个内置 MCP 服务器
-4. SQLite Database (all data stored locally) | SQLite 数据库（所有数据本地存储）
+1. Desktop App (Wails + Vue 3 + TypeScript frontend) | 桌面应用（Wails + Vue 3 + TypeScript 前端�?2. Go Backend Server (REST API on localhost:8099) | Go 后端服务器（REST API，localhost:8099�?3. 5 Built-in MCP Servers (filesystem, process, databases, sh, embedding) | 5 个内�?MCP 服务�?4. SQLite Database (all data stored locally) | SQLite 数据库（所有数据本地存储）
 5. Local Embedding Service (all-MiniLM-L6-v2 for vector embeddings) | 本地嵌入服务
 
 ## Complete Feature Documentation | 完整功能文档
@@ -23,35 +15,30 @@ AutoX 是一个开源、本地优先的 AI 自动化平台，完全在你的桌�
 ### AI Agent Orchestration | AI Agent 编排
 Each agent is a self-contained AI worker with system prompt, AI model (OpenAI/Anthropic), tools (MCP), and memory. Agents work in sequential pipeline, parallel processing, or hierarchical delegation patterns.
 
-每个 Agent 是独立的 AI 工作单元，包含系统提示词、AI 模型、MCP 工具和记忆。支持串行管道、并行处理和层次化委派模式。
-
+每个 Agent 是独立的 AI 工作单元，包含系统提示词、AI 模型、MCP 工具和记忆。支持串行管道、并行处理和层次化委派模式�?
 ### MCP Protocol Support | MCP 协议支持
 Built-in servers: filesystem, process, databases, sh, embedding. Transport: stdio (local) and HTTP/SSE (remote). Security: process isolation, workspace restrictions, command whitelisting, audit logging.
 
-内置服务器：文件系统、进程管理、数据库、Shell、嵌入向量。传输：stdio（本地）和 HTTP/SSE（远程）。安全：进程隔离、工作区限制、命令白名单、审计日志。
-
+内置服务器：文件系统、进程管理、数据库、Shell、嵌入向量。传输：stdio（本地）�?HTTP/SSE（远程）。安全：进程隔离、工作区限制、命令白名单、审计日志�?
 ### Knowledge Base & RAG | 知识库与 RAG
-Pipeline: Document Upload → Chunk Split → Local Embedding → Vector Store → Semantic Search → LLM Generation. Supports MD, TXT, PDF, CSV, JSON, HTML. Embedding model: all-MiniLM-L6-v2 (384 dim, ~90MB).
+Pipeline: Document Upload �?Chunk Split �?Local Embedding �?Vector Store �?Semantic Search �?LLM Generation. Supports MD, TXT, PDF, CSV, JSON, HTML. Embedding model: all-MiniLM-L6-v2 (384 dim, ~90MB).
 
-流程：文档上传 → 分块切割 → 本地嵌入 → 向量存储 → 语义搜索 → LLM 生成。支持 MD、TXT、PDF、CSV、JSON、HTML。嵌入模型：all-MiniLM-L6-v2。
-
+流程：文档上�?�?分块切割 �?本地嵌入 �?向量存储 �?语义搜索 �?LLM 生成。支�?MD、TXT、PDF、CSV、JSON、HTML。嵌入模型：all-MiniLM-L6-v2�?
 ### Process Management | 进程管理
 Health checks (default 10s), auto-recovery with exponential backoff, resource tracking (CPU/memory), graceful shutdown.
 
-健康检查（默认 10 秒），自动恢复（指数退避），资源追踪（CPU/内存），优雅关闭。
-
+健康检查（默认 10 秒），自动恢复（指数退避），资源追踪（CPU/内存），优雅关闭�?
 ### Desktop Application | 桌面应用
 System tray, keyboard shortcuts (Ctrl+N, Ctrl+K, Ctrl+,, F11), auto-start, dark/light themes.
 
-系统托盘、键盘快捷键、开机自启、暗色/亮色主题。
-
+系统托盘、键盘快捷键、开机自启、暗�?亮色主题�?
 ## Multilingual Support | 多语言支持
-- English: https://autox.io/
-- 简体中文: https://autox.io/zh/
+- English: https://auto-future.github.io/autox-doc-web/
+- 简体中�? https://auto-future.github.io/autox-doc-web/zh/
 
 ## Contact | 联系方式
-- Website: https://autox.io
+- Website: https://auto-future.github.io/autox-doc-web
 - GitHub: https://github.com/auto-future/AutoX
-- Email: autox@autox.io
+- Email: autox@auto-future.github.io/autox-doc-web
 - WeChat: ssyj888666888
 - License: MIT

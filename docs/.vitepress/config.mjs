@@ -10,26 +10,26 @@ const sharedHead = [
   ['meta', { name: 'author', content: 'AutoX Team' }],
   ['meta', { name: 'keywords', content: 'AutoX, AI automation, AI agent, MCP protocol, Model Context Protocol, AI platform, desktop automation, RAG, knowledge base, open source AI, local AI, AI orchestration, process management' }],
   ['meta', { property: 'og:type', content: 'website' }],
-  ['meta', { property: 'og:url', content: 'https://autox.io' }],
-  ['meta', { property: 'og:image', content: 'https://autox.io/og-image.png' }],
+  ['meta', { property: 'og:url', content: 'https://auto-future.github.io/autox-doc-web' }],
+  ['meta', { property: 'og:image', content: 'https://auto-future.github.io/autox-doc-web/og-image.png' }],
   ['meta', { property: 'og:site_name', content: 'AutoX' }],
   ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-  ['meta', { name: 'twitter:url', content: 'https://autox.io' }],
-  ['meta', { name: 'twitter:image', content: 'https://autox.io/og-image.png' }],
+  ['meta', { name: 'twitter:url', content: 'https://auto-future.github.io/autox-doc-web' }],
+  ['meta', { name: 'twitter:image', content: 'https://auto-future.github.io/autox-doc-web/og-image.png' }],
   // hreflang tags for multilingual SEO
-  ['link', { rel: 'alternate', hreflang: 'en', href: 'https://autox.io/' }],
-  ['link', { rel: 'alternate', hreflang: 'zh-CN', href: 'https://autox.io/zh/' }],
-  ['link', { rel: 'alternate', hreflang: 'x-default', href: 'https://autox.io/' }],
+  ['link', { rel: 'alternate', hreflang: 'en', href: 'https://auto-future.github.io/autox-doc-web/' }],
+  ['link', { rel: 'alternate', hreflang: 'zh-CN', href: 'https://auto-future.github.io/autox-doc-web/zh/' }],
+  ['link', { rel: 'alternate', hreflang: 'x-default', href: 'https://auto-future.github.io/autox-doc-web/' }],
   // Structured data
   ['script', { type: 'application/ld+json' }, JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     'name': 'AutoX',
-    'url': 'https://autox.io',
+    'url': 'https://auto-future.github.io/autox-doc-web',
     'description': 'Open source, local-first AI automation platform with MCP protocol support',
     'potentialAction': {
       '@type': 'SearchAction',
-      'target': { '@type': 'EntryPoint', 'urlTemplate': 'https://autox.io/search?q={search_term_string}' },
+      'target': { '@type': 'EntryPoint', 'urlTemplate': 'https://auto-future.github.io/autox-doc-web/search?q={search_term_string}' },
       'query-input': 'required name=search_term_string'
     }
   })],
@@ -41,7 +41,7 @@ const sharedHead = [
     'operatingSystem': 'Windows, macOS, Linux',
     'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'USD' },
     'description': 'Local-first AI automation platform with MCP protocol support',
-    'url': 'https://autox.io',
+    'url': 'https://auto-future.github.io/autox-doc-web',
     'softwareVersion': '1.0.0',
     'author': { '@type': 'Organization', 'name': 'AutoX Contributors' }
   })]
@@ -102,14 +102,14 @@ const enSidebar = {
 // ============================================================
 const zhNav = [
   { text: '首页', link: '/zh/' },
-  { text: '功能特性', link: '/zh/features/' },
+  { text: '功能特�?, link: '/zh/features/' },
   {
     text: '文档',
     items: [
-      { text: '快速入门', link: '/zh/docs/getting-started' },
+      { text: '快速入�?, link: '/zh/docs/getting-started' },
       { text: '安装指南', link: '/zh/docs/installation' },
-      { text: '快速上手', link: '/zh/docs/quick-start' },
-      { text: 'MCP 服务器', link: '/zh/docs/mcp-servers' },
+      { text: '快速上�?, link: '/zh/docs/quick-start' },
+      { text: 'MCP 服务�?, link: '/zh/docs/mcp-servers' },
       { text: '桌面应用', link: '/zh/docs/desktop-app' },
     ]
   },
@@ -128,21 +128,21 @@ const zhSidebar = {
   '/zh/docs/': [{
     text: '文档',
     items: [
-      { text: '快速入门', link: '/zh/docs/getting-started' },
+      { text: '快速入�?, link: '/zh/docs/getting-started' },
       { text: '安装指南', link: '/zh/docs/installation' },
-      { text: '快速上手', link: '/zh/docs/quick-start' },
-      { text: 'MCP 服务器', link: '/zh/docs/mcp-servers' },
+      { text: '快速上�?, link: '/zh/docs/quick-start' },
+      { text: 'MCP 服务�?, link: '/zh/docs/mcp-servers' },
       { text: '桌面应用', link: '/zh/docs/desktop-app' },
     ]
   }],
   '/zh/features/': [{
-    text: '功能特性',
+    text: '功能特�?,
     items: [
       { text: '概览', link: '/zh/features/' },
       { text: 'AI Agent 编排', link: '/zh/features/agent-orchestration' },
       { text: 'MCP 协议', link: '/zh/features/mcp-protocol' },
       { text: '进程管理', link: '/zh/features/process-management' },
-      { text: '知识库 & RAG', link: '/zh/features/knowledge-base' },
+      { text: '知识�?& RAG', link: '/zh/features/knowledge-base' },
     ]
   }]
 }
@@ -177,10 +177,10 @@ export default defineConfig({
       }
     },
     zh: {
-      label: '简体中文',
+      label: '简体中�?,
       lang: 'zh-CN',
-      title: 'AutoX - AI 自动化平台',
-      description: 'AutoX 是一个本地优先、开源的 AI 自动化平台。支持 MCP 协议，可在桌面端构建、部署和管理 AI Agent。支持 Windows、macOS、Linux。',
+      title: 'AutoX - AI 自动化平�?,
+      description: 'AutoX 是一个本地优先、开源的 AI 自动化平台。支�?MCP 协议，可在桌面端构建、部署和管理 AI Agent。支�?Windows、macOS、Linux�?,
       themeConfig: {
         logo: '/logo.svg',
         siteTitle: 'AutoX',
@@ -188,15 +188,15 @@ export default defineConfig({
         sidebar: zhSidebar,
         socialLinks: [{ icon: 'github', link: 'https://github.com/auto-future/AutoX' }],
         footer: {
-          message: '基于 MIT 许可证发布。',
-          copyright: 'Copyright © 2025 AutoX 贡献者'
+          message: '基于 MIT 许可证发布�?,
+          copyright: 'Copyright © 2025 AutoX 贡献�?
         },
         search: { provider: 'local', options: { detailedView: true } },
         editLink: {
           pattern: 'https://github.com/auto-future/autox-doc-web/edit/main/docs/:path',
-          text: '在 GitHub 上编辑此页'
+          text: '�?GitHub 上编辑此�?
         },
-        lastUpdated: { text: '最后更新', formatOptions: { dateStyle: 'long', timeStyle: 'short' } },
+        lastUpdated: { text: '最后更�?, formatOptions: { dateStyle: 'long', timeStyle: 'short' } },
       }
     }
   },
@@ -211,7 +211,7 @@ export default defineConfig({
     ['meta', { name: 'twitter:description', content: 'Open source, local-first AI automation platform. Build and deploy AI agents with MCP protocol support.' }],
   ],
 
-  sitemap: { hostname: 'https://autox.io', lastmodDateOnly: false },
+  sitemap: { hostname: 'https://auto-future.github.io/autox-doc-web', lastmodDateOnly: false },
 
   markdown: { theme: { light: 'github-light', dark: 'github-dark' } },
 

@@ -1,7 +1,6 @@
 ---
 title: 联系我们 - AutoX
-description: 与 AutoX 团队取得联系。社区支持、商务咨询和合作机会。
-head:
+description: �?AutoX 团队取得联系。社区支持、商务咨询和合作机会�?head:
   - - meta
     - name: "robots"
       content: "index, follow"
@@ -10,7 +9,7 @@ head:
       content: "联系 AutoX 团队"
   - - meta
     - property: "og:description"
-      content: "与 AutoX 取得联系 — 开源 AI 自动化平台。微信、邮件、GitHub 和社区渠道。"
+      content: "�?AutoX 取得联系 �?开�?AI 自动化平台。微信、邮件、GitHub 和社区渠道�?
   - - meta
     - property: "og:locale"
       content: "zh_CN"
@@ -18,10 +17,8 @@ head:
 
 # 📬 联系我们
 
-我们很乐意收到你的消息！无论你对 AutoX 有疑问、想要贡献代码还是需要支持——都可以通过以下渠道联系我们。
-
-## 💬 社区与支持
-
+我们很乐意收到你的消息！无论你对 AutoX 有疑问、想要贡献代码还是需要支持——都可以通过以下渠道联系我们�?
+## 💬 社区与支�?
 <div class="contact-grid">
 
 <div class="contact-card">
@@ -38,8 +35,7 @@ head:
 
 ### 💬 Discussions
 
-加入社区讨论，提问、分享想法和经验：
-
+加入社区讨论，提问、分享想法和经验�?
 [GitHub Discussions](https://github.com/auto-future/AutoX/discussions)
 
 </div>
@@ -48,9 +44,8 @@ head:
 
 ### 📧 电子邮件
 
-商务咨询、合作伙伴和私密事务：
-
-**autox@autox.io**
+商务咨询、合作伙伴和私密事务�?
+**autox@auto-future.github.io/autox-doc-web**
 
 </div>
 
@@ -58,7 +53,7 @@ head:
 
 ---
 
-## 💚 微信 — 即时联系
+## 💚 微信 �?即时联系
 
 <div class="wechat-section">
 
@@ -66,14 +61,13 @@ head:
 
 ### 📱 添加微信
 
-扫码或搜索微信 ID 即时联系。
-
+扫码或搜索微�?ID 即时联系�?
 <div class="wechat-id-box">
   <span class="wechat-label">微信 ID</span>
   <code class="wechat-id">ssyj888666888</code>
 </div>
 
-<p class="wechat-note">👋 欢迎随时联系！工作日 24 小时内回复。</p>
+<p class="wechat-note">👋 欢迎随时联系！工作日 24 小时内回复�?/p>
 
 </div>
 
@@ -81,48 +75,38 @@ head:
 
 ### 💡 我们可以帮助你：
 
-- 🚀 **快速入门** — 安装、配置、创建第一个 Agent
-- 🔌 **MCP 集成** — 添加自定义 MCP 服务器
-- 🏢 **企业服务** — 定制部署、私有模型
-- 💼 **商务合作** — 协作与集成机会
-- 🐛 **Bug 报告** — 直接反馈问题
-- 📝 **建议反馈** — 功能请求和建议
-
+- 🚀 **快速入�?* �?安装、配置、创建第一�?Agent
+- 🔌 **MCP 集成** �?添加自定�?MCP 服务�?- 🏢 **企业服务** �?定制部署、私有模�?- 💼 **商务合作** �?协作与集成机�?- 🐛 **Bug 报告** �?直接反馈问题
+- 📝 **建议反馈** �?功能请求和建�?
 </div>
 
 </div>
 
 ---
 
-## 🔗 所有渠道
-
+## 🔗 所有渠�?
 | 渠道 | 联系方式 | 适用场景 |
 |------|----------|----------|
-| **微信** | `ssyj888666888` | 快速咨询、合作洽谈 |
+| **微信** | `ssyj888666888` | 快速咨询、合作洽�?|
 | **GitHub** | [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX) | 代码、Bug、PR |
-| **Discussions** | [GitHub Discussions](https://github.com/auto-future/AutoX/discussions) | 问答、想法、社区 |
-| **邮件** | `autox@autox.io` | 商务、私密事务 |
+| **Discussions** | [GitHub Discussions](https://github.com/auto-future/AutoX/discussions) | 问答、想法、社�?|
+| **邮件** | `autox@auto-future.github.io/autox-doc-web` | 商务、私密事�?|
 | **Release** | [Releases](https://github.com/auto-future/AutoX/releases) | 下载 & 更新日志 |
 
 ---
 
 ## 🤝 参与贡献
 
-AutoX 基于 MIT 许可证开源。我们欢迎各种形式的贡献：
-
-- 💻 **代码** — 新功能、Bug 修复、性能优化
-- 📝 **文档** — 改进文档、添加教程、翻译
-- 🎨 **设计** — UI/UX 改进、图标、品牌
-- 🧪 **测试** — Bug 报告、边界情况、兼容性测试
-- 🌍 **社区** — 回答问题、分享用例
-
+AutoX 基于 MIT 许可证开源。我们欢迎各种形式的贡献�?
+- 💻 **代码** �?新功能、Bug 修复、性能优化
+- 📝 **文档** �?改进文档、添加教程、翻�?- 🎨 **设计** �?UI/UX 改进、图标、品�?- 🧪 **测试** �?Bug 报告、边界情况、兼容性测�?- 🌍 **社区** �?回答问题、分享用�?
 ---
 
 ## ⚠️ 安全漏洞
 
 发现安全漏洞？请**不要**公开发布 Issue。直接联系我们：
 
-- **邮件**: autox@autox.io
+- **邮件**: autox@auto-future.github.io/autox-doc-web
 - **微信**: `ssyj888666888`
 
 <style>

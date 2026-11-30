@@ -1,38 +1,27 @@
-# AutoX — AI Automation Platform | AI 自动化平台
-> AutoX is an open-source, local-first AI automation platform that runs on your desktop. | AutoX 是一个开源、本地优先的 AI 自动化平台，在你的桌面上运行。
-
-## Quick Facts | 快速信息
-- Website: https://autox.io
+# AutoX �?AI Automation Platform | AI 自动化平�?> AutoX is an open-source, local-first AI automation platform that runs on your desktop. | AutoX 是一个开源、本地优先的 AI 自动化平台，在你的桌面上运行�?
+## Quick Facts | 快速信�?- Website: https://auto-future.github.io/autox-doc-web
 - GitHub: https://github.com/auto-future/AutoX
 - License: MIT | Version: 1.0.0
 - Platform: Windows, macOS, Linux
 - Tech Stack: Go + Vue 3 + TypeScript + Wails + SQLite
-- Languages: English (/) | 简体中文 (/zh/)
+- Languages: English (/) | 简体中�?(/zh/)
 
-## What is AutoX? | 什么是 AutoX？
-AutoX is a local-first, open-source AI automation platform that runs entirely on your desktop. It implements MCP protocol with 5 built-in servers.
-AutoX 是一个本地优先、开源的 AI 自动化平台，完全在你的桌面上运行。实现了 MCP 协议，内置 5 个服务器。
-
+## What is AutoX? | 什么是 AutoX�?AutoX is a local-first, open-source AI automation platform that runs entirely on your desktop. It implements MCP protocol with 5 built-in servers.
+AutoX 是一个本地优先、开源的 AI 自动化平台，完全在你的桌面上运行。实现了 MCP 协议，内�?5 个服务器�?
 ## Core Features | 核心功能
-1. AI Agent Orchestration | AI Agent 编排 — Multi-agent collaboration | 多 Agent 协作
-2. MCP Protocol | MCP 协议 — 5 built-in servers | 5 个内置服务器
-3. Desktop App | 桌面应用 — Wails + Vue 3 for Windows/macOS/Linux
-4. Privacy-First | 隐私优先 — All local, no telemetry | 全本地，无遥测
-5. Knowledge Base & RAG | 知识库与 RAG — Local vector storage | 本地向量存储
-6. Process Management | 进程管理 — Auto-recovery with health checks | 自动恢复与健康检查
-
+1. AI Agent Orchestration | AI Agent 编排 �?Multi-agent collaboration | �?Agent 协作
+2. MCP Protocol | MCP 协议 �?5 built-in servers | 5 个内置服务器
+3. Desktop App | 桌面应用 �?Wails + Vue 3 for Windows/macOS/Linux
+4. Privacy-First | 隐私优先 �?All local, no telemetry | 全本地，无遥�?5. Knowledge Base & RAG | 知识库与 RAG �?Local vector storage | 本地向量存储
+6. Process Management | 进程管理 �?Auto-recovery with health checks | 自动恢复与健康检�?
 ## Documentation | 文档
-English (/) | 简体中文 (/zh/)
-- /docs/getting-started — Introduction | 快速入门
-- /docs/installation — Installation guide | 安装指南
-- /docs/quick-start — 5-minute guide | 5 分钟快速上手
-- /docs/mcp-servers — MCP configuration | MCP 服务器配置
-- /docs/desktop-app — Desktop app features | 桌面应用功能
-- /features/ — All features overview | 功能特性概览
-- /download/ — Download AutoX | 下载 AutoX
-- /contact — Contact: WeChat ssyj888666888 | 联系微信：ssyj888666888
+English (/) | 简体中�?(/zh/)
+- /docs/getting-started �?Introduction | 快速入�?- /docs/installation �?Installation guide | 安装指南
+- /docs/quick-start �?5-minute guide | 5 分钟快速上�?- /docs/mcp-servers �?MCP configuration | MCP 服务器配�?- /docs/desktop-app �?Desktop app features | 桌面应用功能
+- /features/ �?All features overview | 功能特性概�?- /download/ �?Download AutoX | 下载 AutoX
+- /contact �?Contact: WeChat ssyj888666888 | 联系微信：ssyj888666888
 
 ## Contact | 联系方式
 - WeChat: ssyj888666888
-- Email: autox@autox.io
+- Email: autox@auto-future.github.io/autox-doc-web
 - GitHub: https://github.com/auto-future/AutoX

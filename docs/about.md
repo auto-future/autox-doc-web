@@ -1,6 +1,6 @@
 ---
 title: About AutoX
-description: About AutoX — open source, local-first AI automation platform. Learn about our mission, technology, and team.
+description: About AutoX �?open source, local-first AI automation platform. Learn about our mission, technology, and team.
 ---
 # 📖 About AutoX
 
@@ -10,18 +10,18 @@ AutoX was created with a simple belief: **AI automation should be local, private
 ## 💡 Why We Built AutoX
 
 ### 🔐 Privacy Matters
-Your code, documents, and API keys should stay on your machine. AutoX processes everything locally — from embeddings to agent conversations. No telemetry, no cloud.
+Your code, documents, and API keys should stay on your machine. AutoX processes everything locally �?from embeddings to agent conversations. No telemetry, no cloud.
 
 ### 🌍 Open Source For All
-Released under the MIT License, AutoX is free for everyone — individuals, startups, and enterprises.
+Released under the MIT License, AutoX is free for everyone �?individuals, startups, and enterprises.
 
 ### 🧩 MCP Protocol First
 AutoX is one of the first desktop applications to fully embrace MCP as its core architecture.
 
-### 🖥️ Desktop-Native Experience
+### 🖥�?Desktop-Native Experience
 Built with Wails + Vue 3 for native performance, system tray integration, and full OS capabilities.
 
-## 🏗️ Technology Stack
+## 🏗�?Technology Stack
 
 | Layer | Technology | Why |
 |-------|-----------|-----|
@@ -40,7 +40,7 @@ Built with Wails + Vue 3 for native performance, system tray integration, and fu
 | **MCP Servers** | 5 built-in |
 | **Platforms** | Windows 10+, macOS 12+, Linux |
 
-## 🗺️ Roadmap
+## 🗺�?Roadmap
 
 ### v1.1 (Coming Soon)
 - Multi-language UI (i18n)
@@ -54,7 +54,7 @@ Built with Wails + Vue 3 for native performance, system tray integration, and fu
 
 ## 📬 Contact
 - **WeChat**: `ssyj888666888`
-- **Email**: autox@autox.io
+- **Email**: autox@auto-future.github.io/autox-doc-web
 - **GitHub**: [@auto-future](https://github.com/auto-future)
 
 table { width: 100%; }

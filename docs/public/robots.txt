@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://autox.io/sitemap.xml
+Sitemap: https://auto-future.github.io/autox-doc-web/sitemap.xml
 Crawl-delay: 1

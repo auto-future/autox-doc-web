@@ -1,7 +1,7 @@
 {
   "name": "autox-io",
   "version": "1.0.0",
-  "description": "AutoX â€” Open Source, Local-First AI Automation Platform. Official website at autox.io.",
+  "description": "AutoX â€?Open Source, Local-First AI Automation Platform. Official website at auto-future.github.io/autox-doc-web.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev docs",
@@ -16,5 +16,5 @@
   "author": "AutoX Contributors",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/auto-future/autox-doc-web.git" },
-  "homepage": "https://autox.io"
+  "homepage": "https://auto-future.github.io/autox-doc-web"
 }
