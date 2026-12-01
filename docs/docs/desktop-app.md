@@ -1,67 +1,85 @@
 # Desktop Application
 
-AutoX provides a full-featured desktop application built with Wails and Vue 3.
+AutoX provides a native Windows desktop application built with **Wails v2** and **Vue 3**.
 
-## Features
+## Architecture
 
-### System Tray Integration
-- Minimize to tray: Keep AutoX running in the background
-- Quick actions: Right-click the tray icon for common tasks
-- Status indicators: See agent status at a glance
+The desktop app embeds a Go backend and Vue 3 frontend into a single executable using the Wails runtime.
 
-### Keyboard Shortcuts
-| Shortcut | Action |
-|----------|--------|
-| `Ctrl+N` | New Agent |
-| `Ctrl+K` | Command Palette |
-| `Ctrl+,` | Settings |
-| `Ctrl+Shift+I` | Developer Tools |
-| `F11` | Fullscreen |
+| Component | Technology |
+|-----------|-----------|
+| Frontend | Vue 3 + TypeScript + Vite + Ant Design Vue |
+| Backend | Go 1.26+ (embedded) |
+| Desktop Runtime | Wails v2 |
+| Database | SQLite (embedded, zero dependency) |
+| Code Editor | Monaco Editor |
+| Terminal | XTerm.js |
 
-### Auto-Start
-Enable auto-start in **Settings → General** to have AutoX launch when you log in.
+## Build & Run
 
-### Process Monitoring
-All agent processes are automatically monitored:
-- Health checks every 10 seconds
-- Auto-recovery on crash
-- Resource limits per agent
-
-## Development Mode
-```bash
+```powershell
+# Clone the repository
 git clone https://github.com/auto-future/AutoX.git
-cd AutoX/frontend && npm install && npm run dev
-cd ../go-server/desktop
-wails dev    # Hot-reload mode
-wails build  # Production build
+cd AutoX/go-server
+
+# Build desktop app (includes frontend assets)
+.\build-desktop.ps1
+
+# Run
+cd desktop\build\bin
+.\AutoX.exe
 ```
 
-## Configuration File
+**Output**: `go-server/desktop/build/bin/AutoX.exe` (~31 MB)
+
+## Data Directory
+
+AutoX stores configuration and data in:
 
 | Platform | Path |
 |----------|------|
-| Windows | `%APPDATA%\AutoX\config.yml` |
-| macOS | `~/Library/Application Support/AutoX/config.yml` |
-| Linux | `~/.config/AutoX/config.yml` |
+| Windows | `%APPDATA%\auto-code-manager` |
 
-```yaml
-server:
-  port: 8099
-  host: localhost
+The directory is **auto-created** on first launch.
 
-mcp_servers:
-  - name: filesystem
-    enabled: true
-  - name: process
-    enabled: true
-  - name: databases
-    enabled: true
-  - name: sh
-    enabled: true
-  - name: embedding
-    enabled: true
+## Development Mode
 
-embedding:
-  model: all-MiniLM-L6-v2
-  storage: ./data/embeddings
+For development with hot-reload:
+
+```bash
+# Terminal 1: Frontend dev server
+cd frontend
+npm install
+npm run dev
+
+# Terminal 2: Wails dev mode
+cd go-server/desktop
+wails dev
 ```
+
+## Configuration
+
+### AI Provider
+Configure AI providers via the **Settings → AI Config** UI, or use environment variables:
+
+```bash
+OPENAI_API_KEY=sk-xxx
+OPENAI_API_BASE=https://api.deepseek.com/v1
+OPENAI_MODEL=deepseek-chat
+```
+
+### Server Port (Web Mode)
+When running in web server mode, the default port is `3200`:
+
+```powershell
+go run . -port 3200
+```
+
+## Platform Support
+
+| Platform | Status | Notes |
+|----------|--------|-------|
+| Windows 10/11 | ✅ Supported | Native Wails desktop app |
+| Linux Server | ✅ Supported | Cross-compiled Go binary |
+| Web Browser | ✅ Supported | Web server mode |
+| macOS Desktop | ❌ Not yet | Help wanted |
