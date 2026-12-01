@@ -1,1 +1,42 @@
-# AutoX Official Website\n\n[![Deploy](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml/badge.svg)](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml)\n\n🌐 **Website**: [auto-future.github.io/autox-doc-web](https://auto-future.github.io/autox-doc-web)\n\nOfficial website for **AutoX** - open-source, local-first AI automation platform.\n\n## Quick Start\n\n```bash\nnpm install\nnpm run dev     # Dev server at localhost:5173\nnpm run build   # Production build\nnpm run preview # Preview production build\n```\n\n## Structure\n\n```\ndocs/\n├── .vitepress/config.mjs    # Site configuration\n├── index.md                  # Homepage\n├── about.md                  # About page\n├── contact.md                # Contact (WeChat: ssyj888666888)\n├── features/                 # Feature docs\n├── docs/                     # User documentation\n├── download/                 # Download page\n└── public/                   # Static assets (robots.txt, llms.txt)\n```\n\n## Deploy\n\nPush to `main` triggers GitHub Pages deploy to `auto-future.github.io/autox-doc-web`.\n\n## Links\n- **AutoX App**: [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX)\n- **Website**: [auto-future.github.io/autox-doc-web](https://auto-future.github.io/autox-doc-web)\n- **Contact**: WeChat `ssyj888666888` | `autox@auto-future.github.io`\n\n## License\nMIT\n
+# AutoX Official Website
+
+[![Deploy](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml/badge.svg)](https://github.com/auto-future/autox-doc-web/actions/workflows/deploy.yml)
+
+🌐 **Website**: [auto-future.github.io/autox-doc-web](https://auto-future.github.io/autox-doc-web)
+
+Official website for **AutoX** - open-source, local-first AI automation platform.
+
+## Quick Start
+
+```bash
+npm install
+npm run dev     # Dev server at localhost:5173
+npm run build   # Production build
+npm run preview # Preview production build
+```
+
+## Structure
+
+```
+docs/
+├── .vitepress/config.mjs    # Site configuration
+├── index.md                  # Homepage
+├── about.md                  # About page
+├── contact.md                # Contact (WeChat: ssyj888666888)
+├── features/                 # Feature docs
+├── docs/                     # User documentation
+├── download/                 # Download page
+└── public/                   # Static assets (robots.txt, llms.txt)
+```
+
+## Deploy
+
+Push to `main` triggers GitHub Pages deploy to `auto-future.github.io/autox-doc-web`.
+
+## Links
+- **AutoX App**: [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX)
+- **Website**: [auto-future.github.io/autox-doc-web](https://auto-future.github.io/autox-doc-web)
+- **Contact**: WeChat `ssyj888666888` | `autox@auto-future.github.io`
+
+## License
+MIT
