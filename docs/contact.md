@@ -10,12 +10,12 @@ head:
       content: "Contact AutoX Team"
   - - meta
     - property: "og:description"
-      content: "Get in touch with AutoX �?open source AI automation platform. WeChat, email, GitHub, and community channels."
+      content: "Get in touch with AutoX —— open source AI automation platform. WeChat, email, GitHub, and community channels."
 ---
 
 # 📬 Contact Us
 
-We'd love to hear from you! Whether you have questions about AutoX, want to contribute, or need support �?reach out through any of the channels below.
+We'd love to hear from you! Whether you have questions about AutoX, want to contribute, or need support —— reach out through any of the channels below.
 
 ## 💬 Community & Support
 
@@ -55,7 +55,7 @@ For business inquiries, partnerships, and private matters:
 
 ---
 
-## 💚 WeChat �?Instant Contact
+## 💚 WeChat —— Instant Contact
 
 <div class="wechat-section">
 
@@ -78,12 +78,12 @@ Scan the QR code or search by WeChat ID to connect instantly.
 
 ### 💡 Topics We Can Help With
 
-- 🚀 **Getting Started** �?Installation, setup, first agent
-- 🔌 **MCP Integration** �?Adding custom MCP servers
-- 🏢 **Enterprise** �?Custom deployments, private models
-- 💼 **Partnership** �?Collaboration and integration opportunities
-- 🐛 **Bug Reports** �?Report issues directly
-- 📝 **Feedback** �?Feature requests and suggestions
+- 🚀 **Getting Started** —— Installation, setup, first agent
+- 🔌 **MCP Integration** —— Adding custom MCP servers
+- 🏢 **Enterprise** —— Custom deployments, private models
+- 💼 **Partnership** —— Collaboration and integration opportunities
+- 🐛 **Bug Reports** —— Report issues directly
+- 📝 **Feedback** —— Feature requests and suggestions
 
 </div>
 
@@ -107,11 +107,11 @@ Scan the QR code or search by WeChat ID to connect instantly.
 
 AutoX is open source under the MIT License. We welcome contributions of all kinds:
 
-- 💻 **Code** �?New features, bug fixes, optimizations
-- 📝 **Documentation** �?Improve docs, add tutorials, translate
-- 🎨 **Design** �?UI/UX improvements, icons, branding
-- 🧪 **Testing** �?Bug reports, edge cases, compatibility testing
-- 🌍 **Community** �?Answer questions, share use cases
+- 💻 **Code** —— New features, bug fixes, optimizations
+- 📝 **Documentation** —— Improve docs, add tutorials, translate
+- 🎨 **Design** —— UI/UX improvements, icons, branding
+- 🧪 **Testing** —— Bug reports, edge cases, compatibility testing
+- 🌍 **Community** —— Answer questions, share use cases
 
 ---
 
