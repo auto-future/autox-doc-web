@@ -151,6 +151,7 @@ const zhSidebar = {
 // VitePress config with i18n
 // ============================================================
 export default defineConfig({
+  base: '/autox-doc-web/',
   // Root locale (English) - content in docs/ root
   locales: {
     root: {
