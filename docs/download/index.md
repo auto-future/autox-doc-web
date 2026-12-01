@@ -81,7 +81,7 @@ cd ../go-server
 go run . -port 3200
 ```
 
-Open **http://localhost:3200** in your browser.
+Open **`http://localhost:3200`** in your browser.
 
 ## 🐧 Linux Server
 

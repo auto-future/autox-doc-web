@@ -81,7 +81,7 @@ cd ../go-server
 go run . -port 3200
 ```
 
-浏览器访问 **http://localhost:3200**。
+浏览器访问 **`http://localhost:3200`**。
 
 ## 🐧 Linux 服务端
 
