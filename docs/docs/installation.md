@@ -1,58 +1,133 @@
 # Installation
 
-## Windows
+AutoX supports three deployment modes: **Windows Desktop**, **Web Server**, and **Linux Server**.
 
-### Option 1: Installer (Recommended)
-1. Download the latest `AutoX_Setup.exe` from the [Downloads page](/download/)
-2. Run the installer and follow the wizard
-3. Launch AutoX from the Start Menu or Desktop shortcut
+## Windows Desktop (Recommended)
 
-### Option 2: Portable
-1. Download `AutoX_portable.zip` from the [Downloads page](/download/)
-2. Extract to your preferred location
-3. Run `AutoX.exe`
+Build a native Windows desktop application with Wails v2.
 
-## macOS
-### Homebrew (Coming Soon)
-```bash
-brew install --cask autox
+### Prerequisites
+
+- **Go** 1.26+ ([download](https://go.dev/dl/))
+- **Node.js** 18+ ([download](https://nodejs.org/))
+- **Wails CLI** v2.10.2
+
+Install Wails CLI:
+```powershell
+go install github.com/wailsapp/wails/v2/cmd/wails@v2.10.2
 ```
 
-### Manual Install
-1. Download `AutoX.dmg` from the [Downloads page](/download/)
-2. Drag `AutoX.app` to your Applications folder
-3. Right-click → Open (first launch only)
+### Build
 
-## Linux
-### AppImage
-```bash
-chmod +x AutoX.AppImage
-./AutoX.AppImage
-```
-
-### From Source
-```bash
+```powershell
+# Clone the repository
 git clone https://github.com/auto-future/AutoX.git
-cd AutoX/go-server/desktop
-wails build
+cd AutoX/go-server
+
+# Build desktop app (includes frontend assets)
+.\build-desktop.ps1
+
+# Run
+cd desktop\build\bin
+.\AutoX.exe
+```
+
+**Output**: `go-server/desktop/build/bin/AutoX.exe` (~31 MB, single file, double-click to run)
+
+**Data directory**: `%APPDATA%\auto-code-manager` (auto-created on first launch)
+
+## Web Server
+
+Run AutoX as a web service accessible from any browser.
+
+### Prerequisites
+
+- **Go** 1.26+
+- **Node.js** 18+
+
+### Build & Run
+
+```powershell
+# Clone the repository
+git clone https://github.com/auto-future/AutoX.git
+cd AutoX
+
+# Build frontend
+cd frontend
+npm install
+npm run build
+
+# Build and run backend
+cd ../go-server
+go run . -port 3200
+```
+
+Open **http://localhost:3200** in your browser.
+
+## Linux Server
+
+Cross-compile and deploy the AutoX server on Linux.
+
+### Build & Deploy
+
+```bash
+# Clone the repository
+git clone https://github.com/auto-future/AutoX.git
+cd AutoX
+
+# Build frontend
+cd frontend && npm install && npm run build
+
+# Cross-compile backend for Linux
+cd ../go-server
+GOOS=linux GOARCH=amd64 go build -o acm-server -ldflags "-s -w" .
+
+# Upload to server and run
+scp acm-server root@your-server:/opt/acm/
+ssh root@your-server
+cd /opt/acm && chmod +x acm-server
+./acm-server -port 3200
 ```
 
 ## Verify Installation
+
 After launching AutoX, you should see:
-1. The AutoX dashboard with agent management
-2. 5 built-in MCP servers running locally
-3. System tray icon (Windows/Linux)
+1. The AutoX interface with AI agent chat
+2. Workspace management for your local projects
+3. The ability to configure AI providers in Settings
+
+## Configure AI Provider
+
+After first launch, go to **Settings → AI Config** and add:
+
+| Field | Example |
+|-------|---------|
+| Name | DeepSeek |
+| API URL | `https://api.deepseek.com/v1` |
+| API Key | `sk-xxxxxxxx` |
+| Model | `deepseek-chat` |
+
+Or use environment variables:
+
+```bash
+OPENAI_API_KEY=sk-xxx
+OPENAI_API_BASE=https://api.deepseek.com/v1
+OPENAI_MODEL=deepseek-chat
+```
 
 ## Troubleshooting
 
-### Windows: "Windows protected your PC"
-Click "More info" → "Run anyway". AutoX is safe but not yet code-signed.
+### PowerShell Execution Policy
 
-### macOS: "Cannot be opened"
-Go to System Preferences → Security & Privacy → Allow AutoX.
+If `build-desktop.ps1` is blocked:
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
 
 ### Port Conflicts
-AutoX uses port `8099` by default. If another application is using this port:
-```bash
-netstat -ano | findstr :8099
+
+AutoX Web Server uses port `3200` by default. If another application is using this port, specify a different port:
+
+```powershell
+go run . -port 8080
 ```
