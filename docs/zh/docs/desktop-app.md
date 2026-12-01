@@ -1,72 +1,90 @@
 ---
 title: 桌面应用
-description: AutoX 桌面应用 — 使用 Wails 和 Vue 3 构建的全功能桌面应用，支持 Windows、macOS、Linux。
+description: AutoX 桌面应用 — 使用 Wails v2 和 Vue 3 构建的原生 Windows 桌面应用。
 ---
 
 # 🖥️ 桌面应用
 
-AutoX 提供基于 Wails 和 Vue 3 构建的全功能桌面应用。
+AutoX 提供使用 **Wails v2** 和 **Vue 3** 构建的原生 Windows 桌面应用。
 
-## 功能特色
+## 技术架构
 
-### 系统托盘集成
-- 最小化到托盘：让 AutoX 在后台持续运行
-- 快捷操作：右键托盘图标快速执行常用任务
-- 状态指示：一键查看 Agent 状态
+桌面应用通过 Wails 运行时将 Go 后端和 Vue 3 前端嵌入到单个可执行文件中。
 
-### 键盘快捷键
-| 快捷键 | 操作 |
-|--------|------|
-| `Ctrl+N` | 新建 Agent |
-| `Ctrl+K` | 命令面板 |
-| `Ctrl+,` | 设置 |
-| `Ctrl+Shift+I` | 开发者工具 |
-| `F11` | 全屏 |
+| 组件 | 技术选型 |
+|------|---------|
+| 前端 | Vue 3 + TypeScript + Vite + Ant Design Vue |
+| 后端 | Go 1.26+（嵌入式） |
+| 桌面运行时 | Wails v2 |
+| 数据库 | SQLite（嵌入式，零依赖） |
+| 代码编辑器 | Monaco Editor |
+| 终端模拟 | XTerm.js |
 
-### 开机自启
-在**设置 → 常规**中启用开机自启，登录时自动启动 AutoX。
+## 构建与运行
 
-### 进程监控
-所有 Agent 进程均被自动监控：
-- 每 10 秒执行健康检查
-- 崩溃后自动恢复
-- 每个 Agent 可配置资源限制
-
-## 开发模式
-```bash
+```powershell
+# 克隆仓库
 git clone https://github.com/auto-future/AutoX.git
-cd AutoX/frontend && npm install && npm run dev
-cd ../go-server/desktop
-wails dev    # 热重载模式
-wails build  # 生产构建
+cd AutoX/go-server
+
+# 构建桌面端（包含前端资源）
+.\build-desktop.ps1
+
+# 运行
+cd desktop\build\bin
+.\AutoX.exe
 ```
 
-## 配置文件
+**产物路径**：`go-server/desktop/build/bin/AutoX.exe`（约 31MB）
+
+## 数据目录
+
+AutoX 的配置和数据存储在：
 
 | 平台 | 路径 |
 |------|------|
-| Windows | `%APPDATA%\AutoX\config.yml` |
-| macOS | `~/Library/Application Support/AutoX/config.yml` |
-| Linux | `~/.config/AutoX/config.yml` |
+| Windows | `%APPDATA%\auto-code-manager` |
 
-```yaml
-server:
-  port: 8099
-  host: localhost
+该目录在**首次启动时自动创建**。
 
-mcp_servers:
-  - name: filesystem
-    enabled: true
-  - name: process
-    enabled: true
-  - name: databases
-    enabled: true
-  - name: sh
-    enabled: true
-  - name: embedding
-    enabled: true
+## 开发模式
 
-embedding:
-  model: all-MiniLM-L6-v2
-  storage: ./data/embeddings
+使用热重载进行开发：
+
+```bash
+# 终端 1：前端开发服务器
+cd frontend
+npm install
+npm run dev
+
+# 终端 2：Wails 开发模式
+cd go-server/desktop
+wails dev
 ```
+
+## 配置
+
+### AI 提供商
+通过**设置 → AI 配置**界面配置，或通过环境变量：
+
+```bash
+OPENAI_API_KEY=sk-xxx
+OPENAI_API_BASE=https://api.deepseek.com/v1
+OPENAI_MODEL=deepseek-chat
+```
+
+### 服务端口（Web 模式）
+在 Web 服务端模式下，默认端口为 `3200`：
+
+```powershell
+go run . -port 3200
+```
+
+## 平台支持
+
+| 平台 | 状态 | 说明 |
+|------|------|------|
+| Windows 10/11 | ✅ 已支持 | 原生 Wails 桌面应用 |
+| Linux 服务器 | ✅ 已支持 | 交叉编译 Go 二进制文件 |
+| Web 浏览器 | ✅ 已支持 | Web 服务端模式 |
+| macOS 桌面端 | ❌ 暂不支持 | 欢迎贡献 |

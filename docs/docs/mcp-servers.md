@@ -1,69 +1,50 @@
 # MCP Servers
 
-Model Context Protocol (MCP) servers are the backbone of AutoX's tool ecosystem.
+AutoX integrates with the **Model Context Protocol (MCP)** ecosystem to extend AI agent capabilities.
 
 ## What is MCP?
-The [Model Context Protocol](https://modelcontextprotocol.io/) is an open standard that enables AI models to securely connect with external tools and data sources. Think of it as "USB-C for AI agents".
 
-## Built-in MCP Servers
-AutoX ships with 5 production-ready MCP servers:
+The [Model Context Protocol](https://modelcontextprotocol.io/) is an open standard developed by Anthropic that enables AI models to securely connect with external tools and data sources. It provides a unified interface for AI agents to interact with various services — think of it as "USB-C for AI agents".
 
-### filesystem
-Secure file operations within a configured workspace.
-| Tool | Description |
-|------|-------------|
-| `read_file` | Read file contents |
-| `write_file` | Create or overwrite files |
-| `list_directory` | List directory contents |
-| `delete_file` | Delete files or directories |
+## MCP in AutoX
 
-### process
-Full process lifecycle management.
-| Tool | Description |
-|------|-------------|
-| `start_process` | Launch a new process |
-| `stop_process` | Terminate a running process |
-| `list_processes` | List all managed processes |
-| `monitor_process` | Get process status and metrics |
+AutoX's Go backend includes **MCP SDK support**, allowing you to connect external MCP-compatible servers to your agents. This means your AI agents can leverage tools from any MCP server in the ecosystem.
 
-### databases
-Query databases with natural language.
-| Tool | Description |
-|------|-------------|
-| `query` | Execute SQL queries |
-| `list_tables` | Show all tables |
-| `describe_table` | Show table schema |
+### Architecture
 
-### sh
-Execute shell commands in a sandboxed environment.
-| Tool | Description |
-|------|-------------|
-| `execute_command` | Run a shell command |
-
-### embedding
-Local vector embedding service.
-| Tool | Description |
-|------|-------------|
-| `embed_text` | Generate text embeddings |
-| `search_similar` | Semantic search |
-| `index_document` | Index a document |
-
-## Adding Custom MCP Servers
-1. Navigate to **Settings → MCP Servers**
-2. Click **Add Server**
-3. Configure:
-```json
-{
-  "name": "my-custom-server",
-  "type": "stdio",
-  "command": "node",
-  "args": ["/path/to/server/index.js"],
-  "env": { "API_KEY": "your-key" }
-}
+```
+┌──────────────┐     MCP Protocol     ┌──────────────────┐
+│  AutoX Agent │ ◄──────────────────► │  MCP Server      │
+│  (Go Backend)│                      │  (filesystem,     │
+└──────────────┘                      │   database,       │
+                                      │   custom tools)   │
+                                      └──────────────────┘
 ```
 
 ## Community MCP Servers
+
+You can connect AutoX to any MCP-compatible server. Here are some popular community servers:
+
+| Server | Description |
+|--------|-------------|
+| **Filesystem** | Secure file operations with configurable access controls |
+| **GitHub** | Repository management, issues, PRs, and code search |
+| **PostgreSQL / SQLite** | Database schema inspection and query execution |
+| **Slack** | Channel management and messaging |
+| **Puppeteer** | Browser automation and web scraping |
+| **Brave Search** | Web and local search capabilities |
+
+> 📚 Browse more at [github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
+
+## Adding MCP Servers to AutoX
+
+1. Navigate to **Settings → MCP** in AutoX
+2. Add an MCP server with its connection details (command, args, environment variables)
+3. The server will appear as available tools for your agents
+
+## Related Resources
+
+- [MCP Specification](https://spec.modelcontextprotocol.io/)
 - [MCP Servers Repository](https://github.com/modelcontextprotocol/servers)
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)
-
-Popular examples: GitHub, Slack, PostgreSQL, Puppeteer, Brave Search
+- [AutoX Features - MCP Protocol](/features/mcp-protocol)
