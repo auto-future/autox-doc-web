@@ -1,138 +1,80 @@
 ---
 layout: page
 title: Download AutoX
-description: Build AutoX from source for Windows Desktop, Web Server, or Linux Server. Open source under Apache 2.0 License.
+description: Download AutoX pre-built binaries for Windows and Linux. Choose your operating system and CPU architecture.
 ---
 
-# 📥 Get AutoX
+# 📥 Download AutoX
 
-AutoX is distributed as **source code**. Choose your platform below and follow the build instructions.
+Choose your product, operating system, and CPU architecture to download the latest version of AutoX.
 
-> ℹ️ **Pre-built binaries** are not yet available. All deployments are built from source. See [GitHub Releases](https://github.com/auto-future/AutoX/releases) for future pre-compiled packages.
+> 🎉 **Current Version: v1.0.0** — Released on 2026-11-30 | [Release Notes](https://github.com/auto-future/AutoX/releases/tag/v1.0.0)
 
-## 🪟 Windows Desktop (Recommended)
+---
 
-Build a native Windows desktop application using Wails v2.
+## 🖥️ Desktop App
 
-### Prerequisites
+Native desktop application with full GUI. Available for Windows.
 
-| Tool | Version | Check |
-|------|---------|-------|
-| **Go** | 1.26+ | `go version` |
-| **Node.js** | 18+ | `node --version` |
-| **Wails CLI** | v2.10.2 | `wails version` |
+| OS | Architecture | Download | Size |
+|---|:---:|---|---|
+| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-desktop-windows-amd64-1.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-desktop-windows-amd64-1.0.0.exe) | ~31 MB |
 
-Install Wails CLI:
+::: tip 💡 After Download
+Run the `.exe` file directly — no installation required. Data is stored in `%APPDATA%\auto-code-manager`.
+
+See [Installation Guide](/docs/installation) for detailed setup instructions.
+:::
+
+---
+
+## 🖧 Server
+
+Headless server for production deployment. Supports Windows and Linux.
+
+| OS | Architecture | Download | Size |
+|---|:---:|---|---|
+| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-server-windows-amd64.zip](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-windows-amd64.zip) | ~10 MB |
+| 🐧 **Linux** | **amd64** (x86_64) | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
+| 🐧 **Linux** | **arm64** (aarch64) | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
+
+### Server Usage
+
+**Windows:**
 ```powershell
-go install github.com/wailsapp/wails/v2/cmd/wails@v2.10.2
+# Extract the zip, then run:
+.\acm-server.exe -port 3200
 ```
 
-### Build Steps
-
-```powershell
-# 1. Clone the repository
-git clone https://github.com/auto-future/AutoX.git
-cd AutoX
-
-# 2. Enter backend directory
-cd go-server
-
-# 3. Build desktop app (includes frontend assets)
-.\build-desktop.ps1
-
-# 4. Run
-cd desktop\build\bin
-.\AutoX.exe
-```
-
-### Output
-
-| File | Size | Location |
-|------|------|----------|
-| `AutoX.exe` | ~31 MB | `go-server/desktop/build/bin/` |
-
-Data directory: `%APPDATA%\auto-code-manager` (auto-created on first launch)
-
-## 🌐 Web Server
-
-Deploy AutoX as a web service accessible from any browser.
-
-### Prerequisites
-
-| Tool | Version |
-|------|---------|
-| **Go** | 1.26+ |
-| **Node.js** | 18+ |
-
-### Build Steps
-
-```powershell
-# 1. Clone the repository
-git clone https://github.com/auto-future/AutoX.git
-cd AutoX
-
-# 2. Build frontend
-cd frontend
-npm install
-npm run build
-
-# 3. Build and run backend
-cd ../go-server
-go run . -port 3200
-```
-
-Open **`http://localhost:3200`** in your browser.
-
-## 🐧 Linux Server
-
-Cross-compile and deploy AutoX server on Linux.
-
-### Build Steps
-
+**Linux:**
 ```bash
-# 1. Clone the repository
-git clone https://github.com/auto-future/AutoX.git
-cd AutoX
-
-# 2. Build frontend
-cd frontend && npm install && npm run build
-
-# 3. Cross-compile backend for Linux
-cd ../go-server
-GOOS=linux GOARCH=amd64 go build -o acm-server -ldflags "-s -w" .
-
-# 4. Upload to server and run
-scp acm-server root@your-server:/opt/acm/
-ssh root@your-server
-cd /opt/acm && chmod +x acm-server
+# Extract and run:
+tar -xzf AutoX-server-linux-amd64.tar.gz
+chmod +x acm-server
 ./acm-server -port 3200
 ```
 
-> 💡 Cross-compilation can also be done from Windows or macOS.
+Open **`http://localhost:3200`** in your browser after starting the server.
 
-## 📋 Repository
-
-| Item | Link |
-|------|------|
-| **Source Code** | [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX) |
-| **License** | Apache 2.0 |
-| **Current Version** | 2.0.0-desktop |
-
-## ⚙️ Configure AI Provider
-
-After launching AutoX, go to **Settings → AI Config** to add your AI provider:
-
-| Field | Example |
-|-------|---------|
-| Name | DeepSeek |
-| API URL | `https://api.deepseek.com/v1` |
-| API Key | `sk-xxxxxxxx` |
-| Model | `deepseek-chat` |
-
-Or use environment variables:
+::: tip ⚙️ Configuration
+Configure your AI provider via **Settings → AI Config** in the web UI, or set environment variables:
 
 ```bash
+# AI Provider (optional, can also be configured in UI)
 OPENAI_API_KEY=sk-xxx
 OPENAI_API_BASE=https://api.deepseek.com/v1
 OPENAI_MODEL=deepseek-chat
 ```
+:::
+
+---
+
+## 🔨 Build from Source
+
+Prefer building from source? See the [Installation Guide](/docs/installation) for instructions on building for your platform.
+
+| Resource | Link |
+|------|------|
+| **Source Code** | [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX) |
+| **License** | Apache 2.0 |
+| **All Releases** | [GitHub Releases](https://github.com/auto-future/AutoX/releases) |

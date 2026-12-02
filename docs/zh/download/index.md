@@ -1,138 +1,80 @@
 ---
 layout: page
 title: 下载 AutoX
-description: 从源码构建 AutoX，支持 Windows 桌面端、Web 服务端和 Linux 服务端。基于 Apache 2.0 许可证开源。
+description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择你的操作系统和 CPU 架构。
 ---
 
-# 📥 获取 AutoX
+# 📥 下载 AutoX
 
-AutoX 以**源码**形式分发。选择你的平台，按照构建说明进行操作。
+选择你的产品类型、操作系统和 CPU 架构，下载最新版 AutoX。
 
-> ℹ️ **预编译安装包暂未提供**，所有部署均从源码构建。后续预编译包请关注 [GitHub Releases](https://github.com/auto-future/AutoX/releases)。
+> 🎉 **当前版本：v1.0.0** — 发布于 2026-11-30 | [更新日志](https://github.com/auto-future/AutoX/releases/tag/v1.0.0)
 
-## 🪟 Windows 桌面端（推荐）
+---
 
-使用 Wails v2 构建原生 Windows 桌面应用。
+## 🖥️ 桌面端
 
-### 环境要求
+带完整图形界面的原生桌面应用。目前支持 Windows。
 
-| 工具 | 版本 | 检查命令 |
-|------|------|---------|
-| **Go** | 1.26+ | `go version` |
-| **Node.js** | 18+ | `node --version` |
-| **Wails CLI** | v2.10.2 | `wails version` |
+| 操作系统 | 架构 | 下载 | 大小 |
+|---|:---:|---|---|
+| 🪟 **Windows** | **amd64**（x86_64） | [AutoX-desktop-windows-amd64-1.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-desktop-windows-amd64-1.0.0.exe) | ~31 MB |
 
-安装 Wails CLI：
+::: tip 💡 下载后直接运行
+无需安装，直接运行 `.exe` 文件即可。数据存储在 `%APPDATA%\auto-code-manager` 目录。
+
+详细安装说明请参阅 [安装指南](/zh/docs/installation)。
+:::
+
+---
+
+## 🖧 服务端
+
+用于生产环境部署的无头服务端。支持 Windows 和 Linux。
+
+| 操作系统 | 架构 | 下载 | 大小 |
+|---|:---:|---|---|
+| 🪟 **Windows** | **amd64**（x86_64） | [AutoX-server-windows-amd64.zip](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-windows-amd64.zip) | ~10 MB |
+| 🐧 **Linux** | **amd64**（x86_64） | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
+| 🐧 **Linux** | **arm64**（aarch64） | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
+
+### 服务端使用方法
+
+**Windows：**
 ```powershell
-go install github.com/wailsapp/wails/v2/cmd/wails@v2.10.2
+# 解压后运行：
+.\acm-server.exe -port 3200
 ```
 
-### 构建步骤
-
-```powershell
-# 1. 克隆仓库
-git clone https://github.com/auto-future/AutoX.git
-cd AutoX
-
-# 2. 进入后端目录
-cd go-server
-
-# 3. 构建桌面端（包含前端资源）
-.\build-desktop.ps1
-
-# 4. 运行
-cd desktop\build\bin
-.\AutoX.exe
-```
-
-### 构建产物
-
-| 文件 | 大小 | 路径 |
-|------|------|------|
-| `AutoX.exe` | ~31 MB | `go-server/desktop/build/bin/` |
-
-数据目录：`%APPDATA%\auto-code-manager`（首次启动自动创建）
-
-## 🌐 Web 服务端
-
-将 AutoX 部署为 Web 服务，通过浏览器访问。
-
-### 环境要求
-
-| 工具 | 版本 |
-|------|------|
-| **Go** | 1.26+ |
-| **Node.js** | 18+ |
-
-### 构建步骤
-
-```powershell
-# 1. 克隆仓库
-git clone https://github.com/auto-future/AutoX.git
-cd AutoX
-
-# 2. 构建前端
-cd frontend
-npm install
-npm run build
-
-# 3. 构建并运行后端
-cd ../go-server
-go run . -port 3200
-```
-
-浏览器访问 **`http://localhost:3200`**。
-
-## 🐧 Linux 服务端
-
-交叉编译 AutoX 服务端并部署到 Linux 服务器。
-
-### 构建步骤
-
+**Linux：**
 ```bash
-# 1. 克隆仓库
-git clone https://github.com/auto-future/AutoX.git
-cd AutoX
-
-# 2. 构建前端
-cd frontend && npm install && npm run build
-
-# 3. 交叉编译后端（Linux）
-cd ../go-server
-GOOS=linux GOARCH=amd64 go build -o acm-server -ldflags "-s -w" .
-
-# 4. 上传至服务器并运行
-scp acm-server root@your-server:/opt/acm/
-ssh root@your-server
-cd /opt/acm && chmod +x acm-server
+# 解压并运行：
+tar -xzf AutoX-server-linux-amd64.tar.gz
+chmod +x acm-server
 ./acm-server -port 3200
 ```
 
-> 💡 交叉编译也可在 Windows 或 macOS 上完成。
+启动后在浏览器访问 **`http://localhost:3200`**。
 
-## 📋 仓库信息
-
-| 项目 | 链接 |
-|------|------|
-| **源码仓库** | [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX) |
-| **许可证** | Apache 2.0 |
-| **当前版本** | 2.0.0-desktop |
-
-## ⚙️ 配置 AI 提供商
-
-启动 AutoX 后，前往「设置 → AI 配置」添加 AI 提供商：
-
-| 字段 | 示例 |
-|------|------|
-| 名称 | DeepSeek |
-| API 地址 | `https://api.deepseek.com/v1` |
-| API Key | `sk-xxxxxxxx` |
-| 模型 | `deepseek-chat` |
-
-或通过环境变量兜底：
+::: tip ⚙️ 配置
+在 Web 界面中通过 **设置 → AI 配置** 添加 AI 提供商，或通过环境变量兜底：
 
 ```bash
+# AI 提供商（可选，也可在界面中配置）
 OPENAI_API_KEY=sk-xxx
 OPENAI_API_BASE=https://api.deepseek.com/v1
 OPENAI_MODEL=deepseek-chat
 ```
+:::
+
+---
+
+## 🔨 从源码构建
+
+如果你想从源码构建，请参阅 [安装指南](/zh/docs/installation) 各平台的构建说明。
+
+| 资源 | 链接 |
+|------|------|
+| **源码仓库** | [github.com/auto-future/AutoX](https://github.com/auto-future/AutoX) |
+| **许可证** | Apache 2.0 |
+| **所有版本** | [GitHub Releases](https://github.com/auto-future/AutoX/releases) |

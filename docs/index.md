@@ -145,10 +145,16 @@ features:
   display: inline-block;
   padding: 14px 40px;
   background: var(--vp-c-brand);
-  color: white;
+  color: #ffffff !important;
   border-radius: 8px;
   font-size: 1.2em;
   font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s, opacity 0.3s;
+}
+
+.cta-section a:hover {
+  background: var(--vp-c-brand-dark);
   text-decoration: none;
 }
 </style>
