@@ -89,7 +89,8 @@ const enSidebar = {
     text: 'Features',
     items: [
       { text: 'Overview', link: '/features/' },
-      { text: 'AI Agent Orchestration', link: '/features/agent-orchestration' },
+      { text: 'One-Sentence Ops', link: '/features/process-management' },
+      { text: 'One-Sentence Database Query', link: '/features/mcp-protocol' },
       { text: 'MCP Protocol', link: '/features/mcp-protocol' },
       { text: 'Process Management', link: '/features/process-management' },
       { text: 'Knowledge Base & RAG', link: '/features/knowledge-base' },
@@ -139,7 +140,8 @@ const zhSidebar = {
     text: '功能特性',
     items: [
       { text: '概览', link: '/zh/features/' },
-      { text: 'AI Agent 编排', link: '/zh/features/agent-orchestration' },
+      { text: '一句话运维', link: '/zh/features/process-management' },
+      { text: '一句话数据库查询', link: '/zh/features/mcp-protocol' },
       { text: 'MCP 协议', link: '/zh/features/mcp-protocol' },
       { text: '进程管理', link: '/zh/features/process-management' },
       { text: '知识库 & RAG', link: '/zh/features/knowledge-base' },

@@ -1,16 +1,16 @@
 ---
 title: AutoX Features
-description: Explore AutoX features — AI agent orchestration, MCP protocol, knowledge base with RAG, process management, and desktop app.
+description: Explore AutoX features — one-sentence ops, one-sentence database queries, MCP protocol, knowledge base with RAG, and process management.
 head:
   - - meta
     - name: "keywords"
-      content: "AutoX features, AI agent, MCP protocol, RAG, knowledge base, process management, desktop AI"
+      content: "AutoX features, one-sentence ops, natural language database query, MCP protocol, RAG, knowledge base, process management, desktop AI"
   - - meta
     - property: "og:title"
       content: "AutoX Features — Complete AI Automation"
   - - meta
     - property: "og:description"
-      content: "Full-featured AI automation platform: agent orchestration, MCP protocol, local RAG knowledge base, enterprise process management."
+      content: "Full-featured AI automation platform: one-sentence ops, natural language database queries, MCP protocol, local RAG knowledge base."
   - - script
     - type: "application/ld+json"
     - |
@@ -23,7 +23,7 @@ head:
             "name": "What is AutoX?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AutoX is an open-source, local-first AI automation platform that runs on your desktop. It enables AI agents to work together using the Model Context Protocol (MCP), with built-in tools for filesystem access, database queries, process management, and more."
+              "text": "AutoX is an open-source, local-first AI automation platform that runs on your desktop. It lets you describe operations or data questions in one sentence and then executes them using the Model Context Protocol (MCP), with built-in tools for filesystem access, database queries, process management, and more."
             }
           },
           {
@@ -58,14 +58,21 @@ head:
 
 AutoX is packed with powerful features for AI-powered automation. Every feature is designed with **privacy, extensibility, and developer experience** in mind.
 
-## 🧠 AI Agent Orchestration
-Create, manage, and orchestrate multiple AI agents with different roles and capabilities.
-- Multi-Agent Collaboration: Agents communicate, delegate, and share context
-- Role-Based Configuration: Per-agent system prompts, tools, and models
-- Conversation Memory: Full chat history with search and export
-- Sequential & Parallel Workflows: Pipeline, fan-out, hierarchical patterns
+## 🛠️ One-Sentence Ops
+Describe the operation in plain language and let AutoX carry it out end to end.
+- Natural Language Planning: one sentence becomes an ordered, verifiable action plan
+- Guarded Execution: risky steps require confirmation, every command is audit-logged
+- Health Verification: automatic post-change health checks with rollback hooks
 
-[Learn more →](/features/agent-orchestration)
+[Learn more →](/features/process-management)
+
+## 🗄️ One-Sentence Database Query
+Ask your data in plain language — AutoX writes, validates and runs the SQL.
+- Schema-Aware Generation: understands your tables, columns and relationships
+- Safe by Default: read-only SQL with validation before execution
+- Explained Results: query output summarized in plain language
+
+[Learn more →](/features/mcp-protocol)
 
 ## 🔌 MCP Protocol Support
 Full implementation of the Model Context Protocol for seamless tool integration.

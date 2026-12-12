@@ -1,16 +1,16 @@
 ---
 title: AutoX 功能特性
-description: 探索 AutoX 功能 — AI Agent 编排、MCP 协议、RAG 知识库、进程管理和桌面应用。
+description: 探索 AutoX 功能 — 一句话运维、一句话数据库查询、MCP 协议、RAG 知识库和进程管理。
 head:
   - - meta
     - name: "keywords"
-      content: "AutoX 功能, AI Agent, MCP 协议, RAG, 知识库, 进程管理, 桌面 AI"
+      content: "AutoX 功能, 一句话运维, 自然语言数据库查询, MCP 协议, RAG, 知识库, 进程管理, 桌面 AI"
   - - meta
     - property: "og:title"
       content: "AutoX 功能特性 — 完整的 AI 自动化"
   - - meta
     - property: "og:description"
-      content: "功能齐全的 AI 自动化平台：Agent 编排、MCP 协议、本地 RAG 知识库、企业级进程管理。"
+      content: "功能齐全的 AI 自动化平台：一句话运维、自然语言数据库查询、MCP 协议、本地 RAG 知识库。"
   - - meta
     - property: "og:locale"
       content: "zh_CN"
@@ -26,7 +26,7 @@ head:
             "name": "什么是 AutoX？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AutoX 是一个开源、本地优先的 AI 自动化平台，运行在你的桌面上。它通过 Model Context Protocol（MCP）让 AI Agent 协同工作，内置文件系统访问、数据库查询、进程管理等工具。"
+              "text": "AutoX 是一个开源、本地优先的 AI 自动化平台，运行在你的桌面上。你可以用一句话描述运维操作或数据查询，它通过 Model Context Protocol（MCP）自动规划并执行，内置文件系统访问、数据库查询、进程管理等工具。"
             }
           },
           {
@@ -61,14 +61,21 @@ head:
 
 AutoX 拥有强大的 AI 自动化功能。每一项功能都以**隐私、可扩展性和开发者体验**为设计核心。
 
-## 🧠 AI Agent 编排
-创建、管理和编排多个具有不同角色和能力的 AI Agent。
-- 多 Agent 协作：Agent 间通信、委派和共享上下文
-- 角色化配置：每个 Agent 独立配置系统提示词、工具和模型
-- 对话记忆：完整的聊天历史，支持搜索和导出
-- 串行与并行工作流：管道、扇形发散、层次化模式
+## 🛠️ 一句话运维
+用大白话描述需求，AutoX 端到端替你执行到位。
+- 自然语言规划：一句话变成有序、可校验的操作计划
+- 受控执行：高风险步骤需二次确认，每条命令全程审计留痕
+- 健康校验：变更后自动健康检查，内置回滚钩子
 
-[了解更多 →](/zh/features/agent-orchestration)
+[了解更多 →](/zh/features/process-management)
+
+## 🗄️ 一句话数据库查询
+用大白话问数据 —— AutoX 负责生成、校验并执行 SQL。
+- 结构感知：理解你的表、字段与关联关系
+- 默认安全：只读 SQL，执行前自动校验
+- 结果解释：查询结果用人话总结
+
+[了解更多 →](/zh/features/mcp-protocol)
 
 ## 🔌 MCP 协议支持
 完整实现 Model Context Protocol，实现无缝工具集成。
