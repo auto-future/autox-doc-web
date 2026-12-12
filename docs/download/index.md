@@ -1,5 +1,4 @@
 ---
-layout: page
 title: Download AutoX
 description: Download AutoX pre-built binaries for Windows and Linux. Choose your operating system and CPU architecture.
 ---

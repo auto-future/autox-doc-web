@@ -1,5 +1,4 @@
 ---
-layout: page
 title: 下载 AutoX
 description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择你的操作系统和 CPU 架构。
 ---
