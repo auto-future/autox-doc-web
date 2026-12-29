@@ -1,16 +1,16 @@
 ---
 title: AutoX Features
-description: Explore AutoX features — one-sentence ops, one-sentence database queries, MCP protocol, knowledge base with RAG, and process management.
+description: Explore AutoX features — one-sentence ops, one-sentence database queries, MCP protocol, and process management.
 head:
   - - meta
     - name: "keywords"
-      content: "AutoX features, one-sentence ops, natural language database query, MCP protocol, RAG, knowledge base, process management, desktop AI"
+      content: "AutoX features, one-sentence ops, natural language database query, MCP protocol, process management, desktop AI"
   - - meta
     - property: "og:title"
       content: "AutoX Features — Complete AI Automation"
   - - meta
     - property: "og:description"
-      content: "Full-featured AI automation platform: one-sentence ops, natural language database queries, MCP protocol, local RAG knowledge base."
+      content: "Full-featured AI automation platform: one-sentence ops, natural language database queries, MCP protocol."
   - - script
     - type: "application/ld+json"
     - |
@@ -82,15 +82,6 @@ Full implementation of the Model Context Protocol for seamless tool integration.
 - Multi-Layer Security: Process isolation, workspace restrictions, audit logging
 
 [Learn more →](/features/mcp-protocol)
-
-## 📚 Knowledge Base & RAG
-Built-in retrieval-augmented generation with local vector storage.
-- Local Embedding: all-MiniLM-L6-v2 for privacy-first processing
-- Multi-Format: PDF, Markdown, TXT, CSV, JSON, HTML
-- Semantic Search: Fast similarity search across all documents
-- Collection Management: Organize documents into logical groups
-
-[Learn more →](/features/knowledge-base)
 
 ## ⚙️ Enterprise Process Management
 Full lifecycle management for all automation processes.

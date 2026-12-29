@@ -46,11 +46,6 @@ features:
     details: SQLite 本地存储、本地嵌入服务、无遥测。你的 API 密钥、文档和数据永远不会离开你的机器。
     link: /zh/features/
 
-  - icon: 📚
-    title: 知识库与 RAG
-    details: 内置本地向量存储与检索增强生成。上传文档，让助手基于你的实际数据回答问题。
-    link: /zh/features/knowledge-base
-
   - icon: ⚡
     title: TOON 输出格式 — 更省 Token、运行更快
     details: v3.0.0 引入 Token-Oriented Object Notation（TOON）输出格式。极简、省 Token 的协议，显著降低提示词 Token 消耗，让 Agent 执行更快。

@@ -46,11 +46,6 @@ features:
     details: SQLite local storage, local embedding service, no telemetry. Your API keys, documents, and data never leave your machine.
     link: /features/
 
-  - icon: 📚
-    title: Knowledge Base with RAG
-    details: Built-in local vector storage with retrieval-augmented generation. Upload documents, let the assistant answer based on your actual data.
-    link: /features/knowledge-base
-
   - icon: ⚡
     title: TOON Format — Less Tokens, Faster Runs
     details: Token-Oriented Object Notation output in v3.0.0. Slashes prompt tokens and accelerates agent execution with a lean, token-efficient protocol.

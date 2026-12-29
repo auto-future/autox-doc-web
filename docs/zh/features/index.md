@@ -1,16 +1,16 @@
 ---
 title: AutoX 功能特性
-description: 探索 AutoX 功能 — 一句话运维、一句话数据库查询、MCP 协议、RAG 知识库和进程管理。
+description: 探索 AutoX 功能 — 一句话运维、一句话数据库查询、MCP 协议和进程管理。
 head:
   - - meta
     - name: "keywords"
-      content: "AutoX 功能, 一句话运维, 自然语言数据库查询, MCP 协议, RAG, 知识库, 进程管理, 桌面 AI"
+      content: "AutoX 功能, 一句话运维, 自然语言数据库查询, MCP 协议, 进程管理, 桌面 AI"
   - - meta
     - property: "og:title"
       content: "AutoX 功能特性 — 完整的 AI 自动化"
   - - meta
     - property: "og:description"
-      content: "功能齐全的 AI 自动化平台：一句话运维、自然语言数据库查询、MCP 协议、本地 RAG 知识库。"
+      content: "功能齐全的 AI 自动化平台：一句话运维、自然语言数据库查询、MCP 协议。"
   - - meta
     - property: "og:locale"
       content: "zh_CN"
@@ -85,15 +85,6 @@ AutoX 拥有强大的 AI 自动化功能。每一项功能都以**隐私、可�
 - 多层安全：进程隔离、工作区限制、审计日志
 
 [了解更多 →](/zh/features/mcp-protocol)
-
-## 📚 知识库与 RAG
-内置检索增强生成，采用本地向量存储。
-- 本地嵌入：all-MiniLM-L6-v2，隐私优先处理
-- 多格式支持：PDF、Markdown、TXT、CSV、JSON、HTML
-- 语义搜索：跨文档快速相似度搜索
-- 集合管理：将文档组织为逻辑分组
-
-[了解更多 →](/zh/features/knowledge-base)
 
 ## ⚙️ 企业级进程管理
 对所有自动化进程的全生命周期管理。

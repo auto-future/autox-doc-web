@@ -8,7 +8,7 @@ const sharedHead = [
   ['meta', { name: 'theme-color', content: '#6366f1' }],
   ['meta', { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' }],
   ['meta', { name: 'author', content: 'AutoX Team' }],
-  ['meta', { name: 'keywords', content: 'AutoX, AI automation, AI agent, MCP protocol, Model Context Protocol, AI platform, desktop automation, RAG, knowledge base, open source AI, local AI, AI orchestration, process management' }],
+  ['meta', { name: 'keywords', content: 'AutoX, AI automation, AI agent, MCP protocol, Model Context Protocol, AI platform, desktop automation, open source AI, local AI, AI orchestration, process management' }],
   ['meta', { property: 'og:type', content: 'website' }],
   ['meta', { property: 'og:url', content: 'https://auto-future.github.io/autox-doc-web' }],
   ['meta', { property: 'og:image', content: 'https://auto-future.github.io/autox-doc-web/og-image.png' }],
@@ -93,7 +93,6 @@ const enSidebar = {
       { text: 'One-Sentence Database Query', link: '/features/mcp-protocol' },
       { text: 'MCP Protocol', link: '/features/mcp-protocol' },
       { text: 'Process Management', link: '/features/process-management' },
-      { text: 'Knowledge Base & RAG', link: '/features/knowledge-base' },
     ]
   }]
 }
@@ -144,7 +143,6 @@ const zhSidebar = {
       { text: '一句话数据库查询', link: '/zh/features/mcp-protocol' },
       { text: 'MCP 协议', link: '/zh/features/mcp-protocol' },
       { text: '进程管理', link: '/zh/features/process-management' },
-      { text: '知识库 & RAG', link: '/zh/features/knowledge-base' },
     ]
   }]
 }

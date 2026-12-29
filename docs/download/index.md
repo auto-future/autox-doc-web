@@ -29,21 +29,14 @@ See [Installation Guide](/docs/installation) for detailed setup instructions.
 
 ## 🖧 Server
 
-Headless server for production deployment. Supports Windows and Linux.
+Headless server for production deployment. Supports Linux.
 
 | OS | Architecture | Download | Size |
 |---|:---:|---|---|
-| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-server-windows-amd64.zip](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-windows-amd64.zip) | ~10 MB |
 | 🐧 **Linux** | **amd64** (x86_64) | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
 | 🐧 **Linux** | **arm64** (aarch64) | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
 
 ### Server Usage
-
-**Windows:**
-```powershell
-# Extract the zip, then run:
-.\acm-server.exe -port 3200
-```
 
 **Linux:**
 ```bash
