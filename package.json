@@ -1,6 +1,6 @@
 {
   "name": "autox-io",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "description": "AutoX â€?Open Source, Local-First AI Automation Platform. Official website at auto-future.github.io/autox-doc-web.",
   "type": "module",
   "scripts": {

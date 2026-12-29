@@ -14,7 +14,7 @@ hero:
       text: Get Started Free
       link: /docs/getting-started
     - theme: alt
-      text: Download v1.0.0
+      text: Download v3.0.0
       link: /download/
     - theme: alt
       text: ⭐ Star on GitHub
@@ -50,6 +50,11 @@ features:
     title: Knowledge Base with RAG
     details: Built-in local vector storage with retrieval-augmented generation. Upload documents, let the assistant answer based on your actual data.
     link: /features/knowledge-base
+
+  - icon: ⚡
+    title: TOON Format — Less Tokens, Faster Runs
+    details: Token-Oriented Object Notation output in v3.0.0. Slashes prompt tokens and accelerates agent execution with a lean, token-efficient protocol.
+    link: /features/
 ---
 
 <div class="home-content">

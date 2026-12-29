@@ -14,7 +14,7 @@ hero:
       text: 免费开始使用
       link: /zh/docs/getting-started
     - theme: alt
-      text: 下载 v1.0.0
+      text: 下载 v3.0.0
       link: /zh/download/
     - theme: alt
       text: ⭐ Star on GitHub
@@ -50,6 +50,11 @@ features:
     title: 知识库与 RAG
     details: 内置本地向量存储与检索增强生成。上传文档，让助手基于你的实际数据回答问题。
     link: /zh/features/knowledge-base
+
+  - icon: ⚡
+    title: TOON 输出格式 — 更省 Token、运行更快
+    details: v3.0.0 引入 Token-Oriented Object Notation（TOON）输出格式。极简、省 Token 的协议，显著降低提示词 Token 消耗，让 Agent 执行更快。
+    link: /zh/features/
 ---
 
 <div class="home-content">

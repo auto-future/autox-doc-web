@@ -104,6 +104,15 @@ AutoX 拥有强大的 AI 自动化功能。每一项功能都以**隐私、可�
 
 [了解更多 →](/zh/features/process-management)
 
+
+## ⚡ TOON 输出格式
+Token-Oriented Object Notation（TOON）—— v3.0.0 引入的精简、省 Token 的输出格式。
+- 更省 Token：紧凑的记法大幅降低提示词 Token 消耗
+- 运行更快：更轻量的解析开销，加速 Agent 执行
+- 流式更清晰：结构化、按行输出，易于解析与调试
+
+[了解更多 →](/zh/features/)
+
 ## 🔒 安全与隐私
 - 全本地 — 无云端，无第三方服务器
 - API 密钥在本地配置中加密存储

@@ -37,19 +37,19 @@ Built with Wails + Vue 3 for native performance, system tray integration, and fu
 
 | Metric | Value |
 |--------|-------|
-| **Version** | 1.0.0 |
+| **Version** | 3.0.0 |
 | **License** | MIT |
 | **MCP Servers** | 5 built-in |
 | **Platforms** | Windows 10+, macOS 12+, Linux |
 
 ## 🗺️ Roadmap
 
-### v1.1 (Coming Soon)
+### v3.1 (Coming Soon)
 - Multi-language UI (i18n)
 - Plugin marketplace
 - More built-in MCP servers
 
-### v1.2 (Planned)
+### v3.2 (Planned)
 - Collaborative agents
 - Scheduled automation
 - Webhook triggers

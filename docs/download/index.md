@@ -7,7 +7,7 @@ description: Download AutoX pre-built binaries for Windows and Linux. Choose you
 
 Choose your product, operating system, and CPU architecture to download the latest version of AutoX.
 
-> 🎉 **Current Version: v1.0.0** — Released on 2026-11-30 | [Release Notes](https://github.com/auto-future/AutoX/releases/tag/v1.0.0)
+> 🎉 **Current Version: v3.0.0** — Released on 2026-12-29 | [Release Notes](https://github.com/auto-future/AutoX/releases/tag/v3.0.0)
 
 ---
 
@@ -17,7 +17,7 @@ Native desktop application with full GUI. Available for Windows.
 
 | OS | Architecture | Download | Size |
 |---|:---:|---|---|
-| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-desktop-windows-amd64-1.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-desktop-windows-amd64-1.0.0.exe) | ~31 MB |
+| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-desktop-windows-amd64-3.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-desktop-windows-amd64-3.0.0.exe) | ~31 MB |
 
 ::: tip 💡 After Download
 Run the `.exe` file directly — no installation required. Data is stored in `%APPDATA%\auto-code-manager`.
@@ -33,9 +33,9 @@ Headless server for production deployment. Supports Windows and Linux.
 
 | OS | Architecture | Download | Size |
 |---|:---:|---|---|
-| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-server-windows-amd64.zip](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-windows-amd64.zip) | ~10 MB |
-| 🐧 **Linux** | **amd64** (x86_64) | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
-| 🐧 **Linux** | **arm64** (aarch64) | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v1.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
+| 🪟 **Windows** | **amd64** (x86_64) | [AutoX-server-windows-amd64.zip](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-windows-amd64.zip) | ~10 MB |
+| 🐧 **Linux** | **amd64** (x86_64) | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
+| 🐧 **Linux** | **arm64** (aarch64) | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
 
 ### Server Usage
 

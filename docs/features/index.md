@@ -101,6 +101,15 @@ Full lifecycle management for all automation processes.
 
 [Learn more →](/features/process-management)
 
+
+## ⚡ TOON Output Format
+Token-Oriented Object Notation (TOON) — the lean, token-efficient output format introduced in v3.0.0.
+- Fewer Tokens: compact notation slashes prompt-token consumption
+- Faster Runs: lighter parsing overhead accelerates agent execution
+- Cleaner Streaming: structured, line-oriented output that is easy to parse and debug
+
+[Learn more →](/features/)
+
 ## 🔒 Security & Privacy
 - All local — No cloud, no third-party servers
 - API keys encrypted in local config
