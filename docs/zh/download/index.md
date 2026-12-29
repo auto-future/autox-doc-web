@@ -29,21 +29,14 @@ description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择
 
 ## 🖧 服务端
 
-用于生产环境部署的无头服务端。支持 Windows 和 Linux。
+用于生产环境部署的无头服务端。支持 Linux。
 
 | 操作系统 | 架构 | 下载 | 大小 |
 |---|:---:|---|---|
-| 🪟 **Windows** | **amd64**（x86_64） | [AutoX-server-windows-amd64.zip](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-windows-amd64.zip) | ~10 MB |
 | 🐧 **Linux** | **amd64**（x86_64） | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
 | 🐧 **Linux** | **arm64**（aarch64） | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
 
 ### 服务端使用方法
-
-**Windows：**
-```powershell
-# 解压后运行：
-.\acm-server.exe -port 3200
-```
 
 **Linux：**
 ```bash
