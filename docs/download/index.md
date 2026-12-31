@@ -18,6 +18,7 @@ Native desktop application with full GUI. Available for Windows.
 | OS | Architecture | Download | Size |
 |---|:---:|---|---|
 | 🪟 **Windows** | **amd64** (x86_64) | [AutoX-desktop-windows-amd64-3.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-desktop-windows-amd64-3.0.0.exe) | ~31 MB |
+<DownloadStats />
 
 ::: tip 💡 After Download
 Run the `.exe` file directly — no installation required. Data is stored in `%APPDATA%\auto-code-manager`.

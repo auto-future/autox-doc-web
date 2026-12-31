@@ -18,6 +18,7 @@ description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择
 | 操作系统 | 架构 | 下载 | 大小 |
 |---|:---:|---|---|
 | 🪟 **Windows** | **amd64**（x86_64） | [AutoX-desktop-windows-amd64-3.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-desktop-windows-amd64-3.0.0.exe) | ~31 MB |
+<DownloadStats locale="zh" />
 
 ::: tip 💡 下载后直接运行
 无需安装，直接运行 `.exe` 文件即可。数据存储在 `%APPDATA%\auto-code-manager` 目录。
