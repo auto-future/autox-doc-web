@@ -14,7 +14,7 @@ hero:
       text: 免费开始使用
       link: /zh/docs/getting-started
     - theme: alt
-      text: 下载 v3.0.0
+      text: 下载 v4.0.0
       link: /zh/download/
     - theme: alt
       text: ⭐ Star on GitHub
@@ -41,6 +41,16 @@ features:
     details: 使用 Wails + Vue 3 构建的原生桌面体验。一键安装，零云端依赖。所有数据留在本地。
     link: /zh/docs/desktop-app
 
+  - icon: 🖱️
+    title: 操控电脑 — 鼠标与键盘
+    details: AutoX 可以直接操控你的桌面：移动与点击鼠标、滚动滚轮、输入文字，并截屏确认结果。
+    link: /zh/features/
+
+  - icon: 👁️
+    title: 识别屏幕 — 多模态视觉
+    details: 截取屏幕并交给视觉模型理解。复合工具把「鼠标操作 + 截屏 + 识别」合成一步完成。
+    link: /zh/features/
+
   - icon: 🔒
     title: 隐私优先架构
     details: SQLite 本地存储、本地嵌入服务、无遥测。你的 API 密钥、文档和数据永远不会离开你的机器。
@@ -48,7 +58,7 @@ features:
 
   - icon: ⚡
     title: TOON 输出格式 — 更省 Token、运行更快
-    details: v3.0.0 引入 Token-Oriented Object Notation（TOON）输出格式。极简、省 Token 的协议，显著降低提示词 Token 消耗，让 Agent 执行更快。
+    details: v3.0.0 引入 Token-Oriented Object Notation（TOON）输出格式；v4.0.0 新增操控电脑与识别屏幕能力。极简、省 Token 的协议，显著降低提示词 Token 消耗，让 Agent 执行更快。
     link: /zh/features/
 ---
 

@@ -14,7 +14,7 @@ hero:
       text: Get Started Free
       link: /docs/getting-started
     - theme: alt
-      text: Download v3.0.0
+      text: Download v4.0.0
       link: /download/
     - theme: alt
       text: ⭐ Star on GitHub
@@ -41,6 +41,16 @@ features:
     details: Native desktop experience built with Wails + Vue 3. One-click installation, zero cloud dependencies. All your data stays local.
     link: /docs/desktop-app
 
+  - icon: 🖱️
+    title: Computer Control — Mouse & Keyboard
+    details: AutoX can drive your desktop: move and click the mouse, scroll, and type text, then verify the result by looking at the screen.
+    link: /zh/features/
+
+  - icon: 👁️
+    title: Screen Recognition — Multimodal Vision
+    details: Capture the screen and let a vision model read it. Composite tools combine a mouse action with screenshot + recognition in one step.
+    link: /features/
+
   - icon: 🔒
     title: Privacy-First Architecture
     details: SQLite local storage, local embedding service, no telemetry. Your API keys, documents, and data never leave your machine.
@@ -48,7 +58,7 @@ features:
 
   - icon: ⚡
     title: TOON Format — Less Tokens, Faster Runs
-    details: Token-Oriented Object Notation output in v3.0.0. Slashes prompt tokens and accelerates agent execution with a lean, token-efficient protocol.
+    details: Token-Oriented Object Notation output in v3.0.0, plus desktop control & screen recognition in v4.0.0. Slashes prompt tokens and accelerates agent execution with a lean, token-efficient protocol.
     link: /features/
 ---
 

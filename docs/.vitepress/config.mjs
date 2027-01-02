@@ -42,7 +42,7 @@ const sharedHead = [
     'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'USD' },
     'description': 'Local-first AI automation platform with MCP protocol support',
     'url': 'https://auto-future.github.io/autox-doc-web',
-    'softwareVersion': '3.0.0',
+    'softwareVersion': '4.0.0',
     'author': { '@type': 'Organization', 'name': 'AutoX Contributors' }
   })]
 ]
@@ -66,7 +66,7 @@ const enNav = [
   { text: 'Download', link: '/download/' },
   { text: 'Contact', link: '/contact' },
   {
-    text: 'v3.0.0',
+    text: 'v4.0.0',
     items: [
       { text: 'GitHub', link: 'https://github.com/auto-future/AutoX' },
       { text: 'Release Notes', link: 'https://github.com/auto-future/AutoX/releases' },
@@ -116,7 +116,7 @@ const zhNav = [
   { text: '下载', link: '/zh/download/' },
   { text: '联系我们', link: '/zh/contact' },
   {
-    text: 'v3.0.0',
+    text: 'v4.0.0',
     items: [
       { text: 'GitHub', link: 'https://github.com/auto-future/AutoX' },
       { text: '更新日志', link: 'https://github.com/auto-future/AutoX/releases' },

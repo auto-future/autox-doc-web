@@ -96,6 +96,16 @@ AutoX 拥有强大的 AI 自动化功能。每一项功能都以**隐私、可�
 [了解更多 →](/zh/features/process-management)
 
 
+## 🖱️ 操控电脑与识别屏幕
+AutoX 可以操控你的电脑，并看懂屏幕上的内容 —— v4.0.0 新增能力。
+- 鼠标控制：移动、点击（左/右/中键）、滚动滚轮，定位桌面任意位置
+- 键盘输入：输入文本（支持中文等 Unicode）与组合快捷键
+- 截屏识别：整屏或指定区域截图，交给多模态模型理解
+- 复合工具：mouse_click_recognize / mouse_move_recognize / mouse_scroll_recognize 一步完成「操作 → 等待 → 截屏 → 识别」
+- 视觉闭环：模型看屏幕、决定下一步动作、再确认结果，实现端到端桌面自动化
+
+[了解更多 →](/zh/features/)
+
 ## ⚡ TOON 输出格式
 Token-Oriented Object Notation（TOON）—— v3.0.0 引入的精简、省 Token 的输出格式。
 - 更省 Token：紧凑的记法大幅降低提示词 Token 消耗

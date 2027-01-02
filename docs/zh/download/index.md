@@ -7,7 +7,7 @@ description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择
 
 选择你的产品类型、操作系统和 CPU 架构，下载最新版 AutoX。
 
-> 🎉 **当前版本：v3.0.0** — 发布于 2026-12-29 | [更新日志](https://github.com/auto-future/AutoX/releases/tag/v3.0.0)
+> 🎉 **当前版本：v4.0.0** — 发布于 2027-01-02 | [更新日志](https://github.com/auto-future/AutoX/releases/tag/v4.0.0)
 
 ---
 
@@ -17,7 +17,7 @@ description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择
 
 | 操作系统 | 架构 | 下载 | 大小 |
 |---|:---:|---|---|
-| 🪟 **Windows** | **amd64**（x86_64） | [AutoX-desktop-windows-amd64-3.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-desktop-windows-amd64-3.0.0.exe) | ~31 MB |
+| 🪟 **Windows** | **amd64**（x86_64） | [AutoX-desktop-windows-amd64-4.0.0.exe](https://github.com/auto-future/AutoX/releases/download/v4.0.0/AutoX-desktop-windows-amd64-4.0.0.exe) | ~31 MB |
 <DownloadStats locale="zh" />
 
 ::: tip 💡 下载后直接运行
@@ -34,8 +34,8 @@ description: 下载 AutoX 预编译安装包，支持 Windows 和 Linux。选择
 
 | 操作系统 | 架构 | 下载 | 大小 |
 |---|:---:|---|---|
-| 🐧 **Linux** | **amd64**（x86_64） | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
-| 🐧 **Linux** | **arm64**（aarch64） | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v3.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
+| 🐧 **Linux** | **amd64**（x86_64） | [AutoX-server-linux-amd64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v4.0.0/AutoX-server-linux-amd64.tar.gz) | ~10 MB |
+| 🐧 **Linux** | **arm64**（aarch64） | [AutoX-server-linux-arm64.tar.gz](https://github.com/auto-future/AutoX/releases/download/v4.0.0/AutoX-server-linux-arm64.tar.gz) | ~9.5 MB |
 
 ### 服务端使用方法
 

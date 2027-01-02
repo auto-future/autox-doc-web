@@ -93,6 +93,16 @@ Full lifecycle management for all automation processes.
 [Learn more →](/features/process-management)
 
 
+## 🖱️ Computer Control & Screen Recognition
+AutoX can operate your computer and see what is on the screen — introduced in v4.0.0.
+- Mouse Control: move, click (left/right/middle), scroll anywhere on the desktop
+- Keyboard Input: type text (Unicode, Chinese supported) and press key combinations
+- Screen Capture: screenshot the full screen or a region for the model to read
+- Composite Tools: mouse_click_recognize / mouse_move_recognize / mouse_scroll_recognize perform action → wait → screenshot → vision recognition in one step
+- Vision Loop: the model looks at the screen, decides the next action, and verifies the result — true end-to-end desktop automation
+
+[Learn more →](/features/)
+
 ## ⚡ TOON Output Format
 Token-Oriented Object Notation (TOON) — the lean, token-efficient output format introduced in v3.0.0.
 - Fewer Tokens: compact notation slashes prompt-token consumption
