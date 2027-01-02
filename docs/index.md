@@ -43,12 +43,12 @@ features:
 
   - icon: 🖱️
     title: Computer Control — Mouse & Keyboard
-    details: AutoX can drive your desktop: move and click the mouse, scroll, and type text, then verify the result by looking at the screen.
-    link: /zh/features/
+    details: "AutoX can drive your desktop — move and click the mouse, scroll, and type text, then verify the result by looking at the screen."
+    link: /features/
 
   - icon: 👁️
     title: Screen Recognition — Multimodal Vision
-    details: Capture the screen and let a vision model read it. Composite tools combine a mouse action with screenshot + recognition in one step.
+    details: "Capture the screen and let a vision model read it. Composite tools combine a mouse action with screenshot + recognition in one step."
     link: /features/
 
   - icon: 🔒
