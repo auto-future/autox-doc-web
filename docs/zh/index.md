@@ -43,12 +43,12 @@ features:
 
   - icon: 🖱️
     title: 操控电脑 — 鼠标与键盘
-    details: AutoX 可以直接操控你的桌面：移动与点击鼠标、滚动滚轮、输入文字，并截屏确认结果。
+    details: "AutoX 可以直接操控你的桌面 — 移动与点击鼠标、滚动滚轮、输入文字，并截屏确认结果。"
     link: /zh/features/
 
   - icon: 👁️
     title: 识别屏幕 — 多模态视觉
-    details: 截取屏幕并交给视觉模型理解。复合工具把「鼠标操作 + 截屏 + 识别」合成一步完成。
+    details: "截取屏幕并交给视觉模型理解。复合工具把「鼠标操作 + 截屏 + 识别」合成一步完成。"
     link: /zh/features/
 
   - icon: 🔒
